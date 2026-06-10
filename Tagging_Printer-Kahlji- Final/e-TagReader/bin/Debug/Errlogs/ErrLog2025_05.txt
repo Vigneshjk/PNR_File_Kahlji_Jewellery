@@ -1,0 +1,59 @@
+( 03-05-2025 14:47:11 ) - System.Net.WebException: Unable to connect to the remote server ---> System.Net.Sockets.SocketException: A connection attempt failed because the connected party did not properly respond after a period of time, or established connection failed because connected host has failed to respond 103.117.117.246:4433
+   at System.Net.Sockets.Socket.DoConnect(EndPoint endPointSnapshot, SocketAddress socketAddress)
+   at System.Net.ServicePoint.ConnectSocketInternal(Boolean connectFailure, Socket s4, Socket s6, Socket& socket, IPAddress& address, ConnectSocketState state, IAsyncResult asyncResult, Exception& exception)
+   --- End of inner exception stack trace ---
+   at System.Net.HttpWebRequest.GetResponse()
+   at _2CQR.SelvaWebService.getApi(String method) in E:\2CQR\2CQR_Jewellery\Reias Jwlr\Modify\Tagging_Printer\e-TagReader\SelvaWebService.cs:line 133
+( 03-05-2025 14:51:10 ) - StatusCodeGet:OK
+( 03-05-2025 14:51:10 ) - Newtonsoft.Json.JsonReaderException: Unexpected character encountered while parsing value: <. Path '', line 0, position 0.
+   at Newtonsoft.Json.JsonTextReader.ParseValue()
+   at Newtonsoft.Json.JsonTextReader.Read()
+   at Newtonsoft.Json.Linq.JObject.Load(JsonReader reader, JsonLoadSettings settings)
+   at Newtonsoft.Json.Linq.JObject.Parse(String json, JsonLoadSettings settings)
+   at Newtonsoft.Json.Linq.JObject.Parse(String json)
+   at _2CQR.SelvaWebService.getApi(String method) in E:\2CQR\2CQR_Jewellery\Reias Jwlr\Modify\Tagging_Printer\e-TagReader\SelvaWebService.cs:line 142
+( 03-05-2025 14:51:22 ) - StatusCodeGet:OK
+( 03-05-2025 14:51:22 ) - Newtonsoft.Json.JsonReaderException: Unexpected character encountered while parsing value: <. Path '', line 0, position 0.
+   at Newtonsoft.Json.JsonTextReader.ParseValue()
+   at Newtonsoft.Json.JsonTextReader.Read()
+   at Newtonsoft.Json.Linq.JObject.Load(JsonReader reader, JsonLoadSettings settings)
+   at Newtonsoft.Json.Linq.JObject.Parse(String json, JsonLoadSettings settings)
+   at Newtonsoft.Json.Linq.JObject.Parse(String json)
+   at _2CQR.SelvaWebService.objPostApi(String method, String tempContent) in E:\2CQR\2CQR_Jewellery\Reias Jwlr\Modify\Tagging_Printer\e-TagReader\SelvaWebService.cs:line 342
+( 03-05-2025 15:09:50 ) - StatusCodeGet:OK
+( 03-05-2025 15:09:50 ) - Newtonsoft.Json.JsonReaderException: Unexpected character encountered while parsing value: <. Path '', line 0, position 0.
+   at Newtonsoft.Json.JsonTextReader.ParseValue()
+   at Newtonsoft.Json.JsonTextReader.Read()
+   at Newtonsoft.Json.Linq.JObject.Load(JsonReader reader, JsonLoadSettings settings)
+   at Newtonsoft.Json.Linq.JObject.Parse(String json, JsonLoadSettings settings)
+   at Newtonsoft.Json.Linq.JObject.Parse(String json)
+   at _2CQR.SelvaWebService.getApi(String method) in E:\2CQR\2CQR_Jewellery\Reias Jwlr\Modify\Tagging_Printer\e-TagReader\SelvaWebService.cs:line 142
+( 03-05-2025 15:10:36 ) - StatusCodeGet:OK
+( 03-05-2025 15:10:36 ) - Newtonsoft.Json.JsonReaderException: Unexpected character encountered while parsing value: <. Path '', line 0, position 0.
+   at Newtonsoft.Json.JsonTextReader.ParseValue()
+   at Newtonsoft.Json.JsonTextReader.Read()
+   at Newtonsoft.Json.Linq.JObject.Load(JsonReader reader, JsonLoadSettings settings)
+   at Newtonsoft.Json.Linq.JObject.Parse(String json, JsonLoadSettings settings)
+   at Newtonsoft.Json.Linq.JObject.Parse(String json)
+   at _2CQR.SelvaWebService.getApi(String method) in E:\2CQR\2CQR_Jewellery\Reias Jwlr\Modify\Tagging_Printer\e-TagReader\SelvaWebService.cs:line 142
+( 03-05-2025 15:17:09 ) - StatusCodeGet:OK
+( 03-05-2025 15:22:19 ) - StatusCodeGet:OK
+( 05-05-2025 10:54:39 ) - StatusCodeGet:OK
+( 05-05-2025 10:54:42 ) - Newtonsoft.Json.JsonReaderException: Unexpected character encountered while parsing value: <. Path '', line 0, position 0.
+   at Newtonsoft.Json.JsonTextReader.ParseValue()
+   at Newtonsoft.Json.JsonTextReader.Read()
+   at Newtonsoft.Json.Linq.JObject.Load(JsonReader reader, JsonLoadSettings settings)
+   at Newtonsoft.Json.Linq.JObject.Parse(String json, JsonLoadSettings settings)
+   at Newtonsoft.Json.Linq.JObject.Parse(String json)
+   at _2CQR.SelvaWebService.getApi(String method) in E:\2CQR\2CQR_Jewellery\Reias Jwlr\Modify\Tagging_Printer\e-TagReader\SelvaWebService.cs:line 142
+( 05-05-2025 10:58:18 ) - System.Net.WebException: The remote server returned an error: (404) Not Found.
+   at System.Net.HttpWebRequest.GetResponse()
+   at _2CQR.SelvaWebService.getApi(String method) in E:\2CQR\2CQR_Jewellery\Reias Jwlr\Modify\Tagging_Printer\e-TagReader\SelvaWebService.cs:line 133
+( 05-05-2025 11:00:59 ) - System.Net.WebException: The remote server returned an error: (404) Not Found.
+   at System.Net.HttpWebRequest.GetResponse()
+   at _2CQR.SelvaWebService.getApi(String method) in E:\2CQR\2CQR_Jewellery\Reias Jwlr\Modify\Tagging_Printer\e-TagReader\SelvaWebService.cs:line 133
+( 05-05-2025 12:02:48 ) - System.Net.WebException: The remote server returned an error: (404) Not Found.
+   at System.Net.HttpWebRequest.GetResponse()
+   at _2CQR.SelvaWebService.getApi(String method) in E:\2CQR\2CQR_Jewellery\Reias Jwlr\Modify\Tagging_Printer - Copy\e-TagReader\SelvaWebService.cs:line 133
+( 05-05-2025 12:03:21 ) - StatusCodeGet:OK
+( 05-05-2025 12:04:37 ) - StatusCodeGet:OK

@@ -1,0 +1,375 @@
+E:\2CQR\2CQR_Jewellery\Reias Jwlr\Modify\Tagging_Printer - Copy\e-TagReader\obj\x86\Debug\Tagging_PrinterPT_G2000e.FrmTagPrinting_Reais.resources
+E:\2CQR\2CQR_Jewellery\Reias Jwlr\Modify\Tagging_Printer - Copy\e-TagReader\obj\x86\Debug\Tagging_PrinterPT_G2000e.Properties.Resources.resources
+E:\2CQR\2CQR_Jewellery\Reias Jwlr\Modify\Tagging_Printer - Copy\e-TagReader\obj\x86\Debug\Tagging_PrinterPT_G2000e.csproj.GenerateResource.cache
+E:\2CQR\2CQR_Jewellery\Reias Jwlr\Modify\Tagging_Printer - Copy\e-TagReader\obj\x86\Debug\Tagging_PrinterPT_G2000e.csproj.CoreCompileInputs.cache
+E:\2CQR\2CQR_Jewellery\Reias Jwlr\Modify\Tagging_Printer - Copy\e-TagReader\bin\x86\Debug\2CQR_Tagging_PrinterPT_G2000e.exe.config
+E:\2CQR\2CQR_Jewellery\Reias Jwlr\Modify\Tagging_Printer - Copy\e-TagReader\bin\x86\Debug\2CQR_Tagging_PrinterPT_G2000e.exe
+E:\2CQR\2CQR_Jewellery\Reias Jwlr\Modify\Tagging_Printer - Copy\e-TagReader\bin\x86\Debug\2CQR_Tagging_PrinterPT_G2000e.pdb
+E:\2CQR\2CQR_Jewellery\Reias Jwlr\Modify\Tagging_Printer - Copy\e-TagReader\bin\x86\Debug\2CQRGConverter.dll
+E:\2CQR\2CQR_Jewellery\Reias Jwlr\Modify\Tagging_Printer - Copy\e-TagReader\bin\x86\Debug\2CQRSl.dll
+E:\2CQR\2CQR_Jewellery\Reias Jwlr\Modify\Tagging_Printer - Copy\e-TagReader\bin\x86\Debug\BouncyCastle.Crypto.dll
+E:\2CQR\2CQR_Jewellery\Reias Jwlr\Modify\Tagging_Printer - Copy\e-TagReader\bin\x86\Debug\Csv.dll
+E:\2CQR\2CQR_Jewellery\Reias Jwlr\Modify\Tagging_Printer - Copy\e-TagReader\bin\x86\Debug\FluentFTP.dll
+E:\2CQR\2CQR_Jewellery\Reias Jwlr\Modify\Tagging_Printer - Copy\e-TagReader\bin\x86\Debug\Microsoft.DotNet.PlatformAbstractions.dll
+E:\2CQR\2CQR_Jewellery\Reias Jwlr\Modify\Tagging_Printer - Copy\e-TagReader\bin\x86\Debug\Microsoft.Extensions.DependencyModel.dll
+E:\2CQR\2CQR_Jewellery\Reias Jwlr\Modify\Tagging_Printer - Copy\e-TagReader\bin\x86\Debug\Newtonsoft.Json.dll
+E:\2CQR\2CQR_Jewellery\Reias Jwlr\Modify\Tagging_Printer - Copy\e-TagReader\bin\x86\Debug\SdkApi.Core.dll
+E:\2CQR\2CQR_Jewellery\Reias Jwlr\Modify\Tagging_Printer - Copy\e-TagReader\bin\x86\Debug\SdkApi.Desktop.dll
+E:\2CQR\2CQR_Jewellery\Reias Jwlr\Modify\Tagging_Printer - Copy\e-TagReader\bin\x86\Debug\SdkApi.Desktop.Usb.dll
+E:\2CQR\2CQR_Jewellery\Reias Jwlr\Modify\Tagging_Printer - Copy\e-TagReader\bin\x86\Debug\SharpSnmpLib.dll
+E:\2CQR\2CQR_Jewellery\Reias Jwlr\Modify\Tagging_Printer - Copy\e-TagReader\bin\x86\Debug\Windows.winmd
+E:\2CQR\2CQR_Jewellery\Reias Jwlr\Modify\Tagging_Printer - Copy\e-TagReader\bin\x86\Debug\System.Runtime.WindowsRuntime.dll
+E:\2CQR\2CQR_Jewellery\Reias Jwlr\Modify\Tagging_Printer - Copy\e-TagReader\bin\x86\Debug\BouncyCastle.Crypto.xml
+E:\2CQR\2CQR_Jewellery\Reias Jwlr\Modify\Tagging_Printer - Copy\e-TagReader\bin\x86\Debug\Csv.xml
+E:\2CQR\2CQR_Jewellery\Reias Jwlr\Modify\Tagging_Printer - Copy\e-TagReader\bin\x86\Debug\FluentFTP.xml
+E:\2CQR\2CQR_Jewellery\Reias Jwlr\Modify\Tagging_Printer - Copy\e-TagReader\bin\x86\Debug\Newtonsoft.Json.xml
+E:\2CQR\2CQR_Jewellery\Reias Jwlr\Modify\Tagging_Printer - Copy\e-TagReader\bin\x86\Debug\SdkApi.Core.pdb
+E:\2CQR\2CQR_Jewellery\Reias Jwlr\Modify\Tagging_Printer - Copy\e-TagReader\bin\x86\Debug\SdkApi.Core.xml
+E:\2CQR\2CQR_Jewellery\Reias Jwlr\Modify\Tagging_Printer - Copy\e-TagReader\bin\x86\Debug\SdkApi.Desktop.pdb
+E:\2CQR\2CQR_Jewellery\Reias Jwlr\Modify\Tagging_Printer - Copy\e-TagReader\bin\x86\Debug\SdkApi.Desktop.xml
+E:\2CQR\2CQR_Jewellery\Reias Jwlr\Modify\Tagging_Printer - Copy\e-TagReader\bin\x86\Debug\SdkApi.Desktop.Usb.pdb
+E:\2CQR\2CQR_Jewellery\Reias Jwlr\Modify\Tagging_Printer - Copy\e-TagReader\obj\x86\Debug\Tagging_PrinterPT_G2000e.csproj.CopyComplete
+E:\2CQR\2CQR_Jewellery\Reias Jwlr\Modify\Tagging_Printer - Copy\e-TagReader\obj\x86\Debug\2CQR_Tagging_PrinterPT_G2000e.exe
+E:\2CQR\2CQR_Jewellery\Reias Jwlr\Modify\Tagging_Printer - Copy\e-TagReader\obj\x86\Debug\2CQR_Tagging_PrinterPT_G2000e.pdb
+E:\2CQR\2CQR_Jewellery\Reias Jwlr\Modify\Tagging_Printer - Copy - Copy - Copy\e-TagReader\bin\x86\Debug\2CQR_Tagging_PrinterPT_G2000e.exe.config
+E:\2CQR\2CQR_Jewellery\Reias Jwlr\Modify\Tagging_Printer - Copy - Copy - Copy\e-TagReader\bin\x86\Debug\2CQR_Tagging_PrinterPT_G2000e.exe
+E:\2CQR\2CQR_Jewellery\Reias Jwlr\Modify\Tagging_Printer - Copy - Copy - Copy\e-TagReader\bin\x86\Debug\2CQR_Tagging_PrinterPT_G2000e.pdb
+E:\2CQR\2CQR_Jewellery\Reias Jwlr\Modify\Tagging_Printer - Copy - Copy - Copy\e-TagReader\bin\x86\Debug\2CQRGConverter.dll
+E:\2CQR\2CQR_Jewellery\Reias Jwlr\Modify\Tagging_Printer - Copy - Copy - Copy\e-TagReader\bin\x86\Debug\2CQRSl.dll
+E:\2CQR\2CQR_Jewellery\Reias Jwlr\Modify\Tagging_Printer - Copy - Copy - Copy\e-TagReader\bin\x86\Debug\BouncyCastle.Crypto.dll
+E:\2CQR\2CQR_Jewellery\Reias Jwlr\Modify\Tagging_Printer - Copy - Copy - Copy\e-TagReader\bin\x86\Debug\Csv.dll
+E:\2CQR\2CQR_Jewellery\Reias Jwlr\Modify\Tagging_Printer - Copy - Copy - Copy\e-TagReader\bin\x86\Debug\FluentFTP.dll
+E:\2CQR\2CQR_Jewellery\Reias Jwlr\Modify\Tagging_Printer - Copy - Copy - Copy\e-TagReader\bin\x86\Debug\Microsoft.DotNet.PlatformAbstractions.dll
+E:\2CQR\2CQR_Jewellery\Reias Jwlr\Modify\Tagging_Printer - Copy - Copy - Copy\e-TagReader\bin\x86\Debug\Microsoft.Extensions.DependencyModel.dll
+E:\2CQR\2CQR_Jewellery\Reias Jwlr\Modify\Tagging_Printer - Copy - Copy - Copy\e-TagReader\bin\x86\Debug\Newtonsoft.Json.dll
+E:\2CQR\2CQR_Jewellery\Reias Jwlr\Modify\Tagging_Printer - Copy - Copy - Copy\e-TagReader\bin\x86\Debug\SdkApi.Core.dll
+E:\2CQR\2CQR_Jewellery\Reias Jwlr\Modify\Tagging_Printer - Copy - Copy - Copy\e-TagReader\bin\x86\Debug\SdkApi.Desktop.dll
+E:\2CQR\2CQR_Jewellery\Reias Jwlr\Modify\Tagging_Printer - Copy - Copy - Copy\e-TagReader\bin\x86\Debug\SdkApi.Desktop.Usb.dll
+E:\2CQR\2CQR_Jewellery\Reias Jwlr\Modify\Tagging_Printer - Copy - Copy - Copy\e-TagReader\bin\x86\Debug\SharpSnmpLib.dll
+E:\2CQR\2CQR_Jewellery\Reias Jwlr\Modify\Tagging_Printer - Copy - Copy - Copy\e-TagReader\bin\x86\Debug\Windows.winmd
+E:\2CQR\2CQR_Jewellery\Reias Jwlr\Modify\Tagging_Printer - Copy - Copy - Copy\e-TagReader\bin\x86\Debug\System.Runtime.WindowsRuntime.dll
+E:\2CQR\2CQR_Jewellery\Reias Jwlr\Modify\Tagging_Printer - Copy - Copy - Copy\e-TagReader\bin\x86\Debug\BouncyCastle.Crypto.xml
+E:\2CQR\2CQR_Jewellery\Reias Jwlr\Modify\Tagging_Printer - Copy - Copy - Copy\e-TagReader\bin\x86\Debug\Csv.xml
+E:\2CQR\2CQR_Jewellery\Reias Jwlr\Modify\Tagging_Printer - Copy - Copy - Copy\e-TagReader\bin\x86\Debug\FluentFTP.xml
+E:\2CQR\2CQR_Jewellery\Reias Jwlr\Modify\Tagging_Printer - Copy - Copy - Copy\e-TagReader\bin\x86\Debug\Newtonsoft.Json.xml
+E:\2CQR\2CQR_Jewellery\Reias Jwlr\Modify\Tagging_Printer - Copy - Copy - Copy\e-TagReader\bin\x86\Debug\SdkApi.Core.pdb
+E:\2CQR\2CQR_Jewellery\Reias Jwlr\Modify\Tagging_Printer - Copy - Copy - Copy\e-TagReader\bin\x86\Debug\SdkApi.Core.xml
+E:\2CQR\2CQR_Jewellery\Reias Jwlr\Modify\Tagging_Printer - Copy - Copy - Copy\e-TagReader\bin\x86\Debug\SdkApi.Desktop.pdb
+E:\2CQR\2CQR_Jewellery\Reias Jwlr\Modify\Tagging_Printer - Copy - Copy - Copy\e-TagReader\bin\x86\Debug\SdkApi.Desktop.xml
+E:\2CQR\2CQR_Jewellery\Reias Jwlr\Modify\Tagging_Printer - Copy - Copy - Copy\e-TagReader\bin\x86\Debug\SdkApi.Desktop.Usb.pdb
+E:\2CQR\2CQR_Jewellery\Reias Jwlr\Modify\Tagging_Printer - Copy - Copy - Copy\e-TagReader\obj\x86\Debug\Tagging_PrinterPT_G2000e.csprojAssemblyReference.cache
+E:\2CQR\2CQR_Jewellery\Reias Jwlr\Modify\Tagging_Printer - Copy - Copy - Copy\e-TagReader\obj\x86\Debug\Tagging_PrinterPT_G2000e.FrmTagPrinting_Reais.resources
+E:\2CQR\2CQR_Jewellery\Reias Jwlr\Modify\Tagging_Printer - Copy - Copy - Copy\e-TagReader\obj\x86\Debug\Tagging_PrinterPT_G2000e.Properties.Resources.resources
+E:\2CQR\2CQR_Jewellery\Reias Jwlr\Modify\Tagging_Printer - Copy - Copy - Copy\e-TagReader\obj\x86\Debug\Tagging_PrinterPT_G2000e.csproj.GenerateResource.cache
+E:\2CQR\2CQR_Jewellery\Reias Jwlr\Modify\Tagging_Printer - Copy - Copy - Copy\e-TagReader\obj\x86\Debug\Tagging_PrinterPT_G2000e.csproj.CoreCompileInputs.cache
+E:\2CQR\2CQR_Jewellery\Reias Jwlr\Modify\Tagging_Printer - Copy - Copy - Copy\e-TagReader\obj\x86\Debug\Tagging_PrinterPT_G2000e.csproj.CopyComplete
+E:\2CQR\2CQR_Jewellery\Reias Jwlr\Modify\Tagging_Printer - Copy - Copy - Copy\e-TagReader\obj\x86\Debug\2CQR_Tagging_PrinterPT_G2000e.exe
+E:\2CQR\2CQR_Jewellery\Reias Jwlr\Modify\Tagging_Printer - Copy - Copy - Copy\e-TagReader\obj\x86\Debug\2CQR_Tagging_PrinterPT_G2000e.pdb
+E:\2CQR\2CQR_Jewellery\Reias Jwlr\Modify\Tagging_Printer - Copy - Copy - Copy - Copy\e-TagReader\bin\x86\Debug\2CQR_Tagging_PrinterPT_G2000e.exe.config
+E:\2CQR\2CQR_Jewellery\Reias Jwlr\Modify\Tagging_Printer - Copy - Copy - Copy - Copy\e-TagReader\bin\x86\Debug\2CQR_Tagging_PrinterPT_G2000e.exe
+E:\2CQR\2CQR_Jewellery\Reias Jwlr\Modify\Tagging_Printer - Copy - Copy - Copy - Copy\e-TagReader\bin\x86\Debug\2CQR_Tagging_PrinterPT_G2000e.pdb
+E:\2CQR\2CQR_Jewellery\Reias Jwlr\Modify\Tagging_Printer - Copy - Copy - Copy - Copy\e-TagReader\bin\x86\Debug\2CQRGConverter.dll
+E:\2CQR\2CQR_Jewellery\Reias Jwlr\Modify\Tagging_Printer - Copy - Copy - Copy - Copy\e-TagReader\bin\x86\Debug\2CQRSl.dll
+E:\2CQR\2CQR_Jewellery\Reias Jwlr\Modify\Tagging_Printer - Copy - Copy - Copy - Copy\e-TagReader\bin\x86\Debug\BouncyCastle.Crypto.dll
+E:\2CQR\2CQR_Jewellery\Reias Jwlr\Modify\Tagging_Printer - Copy - Copy - Copy - Copy\e-TagReader\bin\x86\Debug\Csv.dll
+E:\2CQR\2CQR_Jewellery\Reias Jwlr\Modify\Tagging_Printer - Copy - Copy - Copy - Copy\e-TagReader\bin\x86\Debug\FluentFTP.dll
+E:\2CQR\2CQR_Jewellery\Reias Jwlr\Modify\Tagging_Printer - Copy - Copy - Copy - Copy\e-TagReader\bin\x86\Debug\Microsoft.DotNet.PlatformAbstractions.dll
+E:\2CQR\2CQR_Jewellery\Reias Jwlr\Modify\Tagging_Printer - Copy - Copy - Copy - Copy\e-TagReader\bin\x86\Debug\Microsoft.Extensions.DependencyModel.dll
+E:\2CQR\2CQR_Jewellery\Reias Jwlr\Modify\Tagging_Printer - Copy - Copy - Copy - Copy\e-TagReader\bin\x86\Debug\Newtonsoft.Json.dll
+E:\2CQR\2CQR_Jewellery\Reias Jwlr\Modify\Tagging_Printer - Copy - Copy - Copy - Copy\e-TagReader\bin\x86\Debug\SdkApi.Core.dll
+E:\2CQR\2CQR_Jewellery\Reias Jwlr\Modify\Tagging_Printer - Copy - Copy - Copy - Copy\e-TagReader\bin\x86\Debug\SdkApi.Desktop.dll
+E:\2CQR\2CQR_Jewellery\Reias Jwlr\Modify\Tagging_Printer - Copy - Copy - Copy - Copy\e-TagReader\bin\x86\Debug\SdkApi.Desktop.Usb.dll
+E:\2CQR\2CQR_Jewellery\Reias Jwlr\Modify\Tagging_Printer - Copy - Copy - Copy - Copy\e-TagReader\bin\x86\Debug\SharpSnmpLib.dll
+E:\2CQR\2CQR_Jewellery\Reias Jwlr\Modify\Tagging_Printer - Copy - Copy - Copy - Copy\e-TagReader\bin\x86\Debug\Windows.winmd
+E:\2CQR\2CQR_Jewellery\Reias Jwlr\Modify\Tagging_Printer - Copy - Copy - Copy - Copy\e-TagReader\bin\x86\Debug\System.Runtime.WindowsRuntime.dll
+E:\2CQR\2CQR_Jewellery\Reias Jwlr\Modify\Tagging_Printer - Copy - Copy - Copy - Copy\e-TagReader\bin\x86\Debug\BouncyCastle.Crypto.xml
+E:\2CQR\2CQR_Jewellery\Reias Jwlr\Modify\Tagging_Printer - Copy - Copy - Copy - Copy\e-TagReader\bin\x86\Debug\Csv.xml
+E:\2CQR\2CQR_Jewellery\Reias Jwlr\Modify\Tagging_Printer - Copy - Copy - Copy - Copy\e-TagReader\bin\x86\Debug\FluentFTP.xml
+E:\2CQR\2CQR_Jewellery\Reias Jwlr\Modify\Tagging_Printer - Copy - Copy - Copy - Copy\e-TagReader\bin\x86\Debug\Newtonsoft.Json.xml
+E:\2CQR\2CQR_Jewellery\Reias Jwlr\Modify\Tagging_Printer - Copy - Copy - Copy - Copy\e-TagReader\bin\x86\Debug\SdkApi.Core.pdb
+E:\2CQR\2CQR_Jewellery\Reias Jwlr\Modify\Tagging_Printer - Copy - Copy - Copy - Copy\e-TagReader\bin\x86\Debug\SdkApi.Core.xml
+E:\2CQR\2CQR_Jewellery\Reias Jwlr\Modify\Tagging_Printer - Copy - Copy - Copy - Copy\e-TagReader\bin\x86\Debug\SdkApi.Desktop.pdb
+E:\2CQR\2CQR_Jewellery\Reias Jwlr\Modify\Tagging_Printer - Copy - Copy - Copy - Copy\e-TagReader\bin\x86\Debug\SdkApi.Desktop.xml
+E:\2CQR\2CQR_Jewellery\Reias Jwlr\Modify\Tagging_Printer - Copy - Copy - Copy - Copy\e-TagReader\bin\x86\Debug\SdkApi.Desktop.Usb.pdb
+E:\2CQR\2CQR_Jewellery\Reias Jwlr\Modify\Tagging_Printer - Copy - Copy - Copy - Copy\e-TagReader\obj\x86\Debug\Tagging_PrinterPT_G2000e.Form1.resources
+E:\2CQR\2CQR_Jewellery\Reias Jwlr\Modify\Tagging_Printer - Copy - Copy - Copy - Copy\e-TagReader\obj\x86\Debug\Tagging_PrinterPT_G2000e.FrmTagPrinting_Reais.resources
+E:\2CQR\2CQR_Jewellery\Reias Jwlr\Modify\Tagging_Printer - Copy - Copy - Copy - Copy\e-TagReader\obj\x86\Debug\Tagging_PrinterPT_G2000e.Properties.Resources.resources
+E:\2CQR\2CQR_Jewellery\Reias Jwlr\Modify\Tagging_Printer - Copy - Copy - Copy - Copy\e-TagReader\obj\x86\Debug\Tagging_PrinterPT_G2000e.csproj.GenerateResource.cache
+E:\2CQR\2CQR_Jewellery\Reias Jwlr\Modify\Tagging_Printer - Copy - Copy - Copy - Copy\e-TagReader\obj\x86\Debug\Tagging_PrinterPT_G2000e.csproj.CoreCompileInputs.cache
+E:\2CQR\2CQR_Jewellery\Reias Jwlr\Modify\Tagging_Printer - Copy - Copy - Copy - Copy\e-TagReader\obj\x86\Debug\Tagging_PrinterPT_G2000e.csproj.CopyComplete
+E:\2CQR\2CQR_Jewellery\Reias Jwlr\Modify\Tagging_Printer - Copy - Copy - Copy - Copy\e-TagReader\obj\x86\Debug\2CQR_Tagging_PrinterPT_G2000e.exe
+E:\2CQR\2CQR_Jewellery\Reias Jwlr\Modify\Tagging_Printer - Copy - Copy - Copy - Copy\e-TagReader\obj\x86\Debug\2CQR_Tagging_PrinterPT_G2000e.pdb
+E:\2CQR\2CQR_Jewellery\Reias Jwlr\Modify\Tagging_Printer - Copy - Copy - Copy - Copy\e-TagReader\obj\x86\Debug\Tagging_PrinterPT_G2000e.Form2.resources
+E:\2CQR\2CQR_Jewellery\Reias Jwlr\Modify\Tagging_Printer - Reia_resolution\e-TagReader\bin\x86\Debug\2CQR_Tagging_PrinterPT_G2000e.exe.config
+E:\2CQR\2CQR_Jewellery\Reias Jwlr\Modify\Tagging_Printer - Reia_resolution\e-TagReader\bin\x86\Debug\2CQR_Tagging_PrinterPT_G2000e.exe
+E:\2CQR\2CQR_Jewellery\Reias Jwlr\Modify\Tagging_Printer - Reia_resolution\e-TagReader\bin\x86\Debug\2CQR_Tagging_PrinterPT_G2000e.pdb
+E:\2CQR\2CQR_Jewellery\Reias Jwlr\Modify\Tagging_Printer - Reia_resolution\e-TagReader\bin\x86\Debug\2CQRGConverter.dll
+E:\2CQR\2CQR_Jewellery\Reias Jwlr\Modify\Tagging_Printer - Reia_resolution\e-TagReader\bin\x86\Debug\2CQRSl.dll
+E:\2CQR\2CQR_Jewellery\Reias Jwlr\Modify\Tagging_Printer - Reia_resolution\e-TagReader\bin\x86\Debug\BouncyCastle.Crypto.dll
+E:\2CQR\2CQR_Jewellery\Reias Jwlr\Modify\Tagging_Printer - Reia_resolution\e-TagReader\bin\x86\Debug\Csv.dll
+E:\2CQR\2CQR_Jewellery\Reias Jwlr\Modify\Tagging_Printer - Reia_resolution\e-TagReader\bin\x86\Debug\FluentFTP.dll
+E:\2CQR\2CQR_Jewellery\Reias Jwlr\Modify\Tagging_Printer - Reia_resolution\e-TagReader\bin\x86\Debug\Microsoft.DotNet.PlatformAbstractions.dll
+E:\2CQR\2CQR_Jewellery\Reias Jwlr\Modify\Tagging_Printer - Reia_resolution\e-TagReader\bin\x86\Debug\Microsoft.Extensions.DependencyModel.dll
+E:\2CQR\2CQR_Jewellery\Reias Jwlr\Modify\Tagging_Printer - Reia_resolution\e-TagReader\bin\x86\Debug\Newtonsoft.Json.dll
+E:\2CQR\2CQR_Jewellery\Reias Jwlr\Modify\Tagging_Printer - Reia_resolution\e-TagReader\bin\x86\Debug\SdkApi.Core.dll
+E:\2CQR\2CQR_Jewellery\Reias Jwlr\Modify\Tagging_Printer - Reia_resolution\e-TagReader\bin\x86\Debug\SdkApi.Desktop.dll
+E:\2CQR\2CQR_Jewellery\Reias Jwlr\Modify\Tagging_Printer - Reia_resolution\e-TagReader\bin\x86\Debug\SdkApi.Desktop.Usb.dll
+E:\2CQR\2CQR_Jewellery\Reias Jwlr\Modify\Tagging_Printer - Reia_resolution\e-TagReader\bin\x86\Debug\SharpSnmpLib.dll
+E:\2CQR\2CQR_Jewellery\Reias Jwlr\Modify\Tagging_Printer - Reia_resolution\e-TagReader\bin\x86\Debug\Windows.winmd
+E:\2CQR\2CQR_Jewellery\Reias Jwlr\Modify\Tagging_Printer - Reia_resolution\e-TagReader\bin\x86\Debug\System.Runtime.WindowsRuntime.dll
+E:\2CQR\2CQR_Jewellery\Reias Jwlr\Modify\Tagging_Printer - Reia_resolution\e-TagReader\bin\x86\Debug\BouncyCastle.Crypto.xml
+E:\2CQR\2CQR_Jewellery\Reias Jwlr\Modify\Tagging_Printer - Reia_resolution\e-TagReader\bin\x86\Debug\Csv.xml
+E:\2CQR\2CQR_Jewellery\Reias Jwlr\Modify\Tagging_Printer - Reia_resolution\e-TagReader\bin\x86\Debug\FluentFTP.xml
+E:\2CQR\2CQR_Jewellery\Reias Jwlr\Modify\Tagging_Printer - Reia_resolution\e-TagReader\bin\x86\Debug\Newtonsoft.Json.xml
+E:\2CQR\2CQR_Jewellery\Reias Jwlr\Modify\Tagging_Printer - Reia_resolution\e-TagReader\bin\x86\Debug\SdkApi.Core.pdb
+E:\2CQR\2CQR_Jewellery\Reias Jwlr\Modify\Tagging_Printer - Reia_resolution\e-TagReader\bin\x86\Debug\SdkApi.Core.xml
+E:\2CQR\2CQR_Jewellery\Reias Jwlr\Modify\Tagging_Printer - Reia_resolution\e-TagReader\bin\x86\Debug\SdkApi.Desktop.pdb
+E:\2CQR\2CQR_Jewellery\Reias Jwlr\Modify\Tagging_Printer - Reia_resolution\e-TagReader\bin\x86\Debug\SdkApi.Desktop.xml
+E:\2CQR\2CQR_Jewellery\Reias Jwlr\Modify\Tagging_Printer - Reia_resolution\e-TagReader\bin\x86\Debug\SdkApi.Desktop.Usb.pdb
+E:\2CQR\2CQR_Jewellery\Reias Jwlr\Modify\Tagging_Printer - Reia_resolution\e-TagReader\obj\x86\Debug\Tagging_PrinterPT_G2000e.csprojAssemblyReference.cache
+E:\2CQR\2CQR_Jewellery\Reias Jwlr\Modify\Tagging_Printer - Reia_resolution\e-TagReader\obj\x86\Debug\Tagging_PrinterPT_G2000e.Form2.resources
+E:\2CQR\2CQR_Jewellery\Reias Jwlr\Modify\Tagging_Printer - Reia_resolution\e-TagReader\obj\x86\Debug\Tagging_PrinterPT_G2000e.Properties.Resources.resources
+E:\2CQR\2CQR_Jewellery\Reias Jwlr\Modify\Tagging_Printer - Reia_resolution\e-TagReader\obj\x86\Debug\Tagging_PrinterPT_G2000e.csproj.GenerateResource.cache
+E:\2CQR\2CQR_Jewellery\Reias Jwlr\Modify\Tagging_Printer - Reia_resolution\e-TagReader\obj\x86\Debug\Tagging_PrinterPT_G2000e.csproj.CoreCompileInputs.cache
+E:\2CQR\2CQR_Jewellery\Reias Jwlr\Modify\Tagging_Printer - Reia_resolution\e-TagReader\obj\x86\Debug\Tagging_PrinterPT_G2000e.csproj.CopyComplete
+E:\2CQR\2CQR_Jewellery\Reias Jwlr\Modify\Tagging_Printer - Reia_resolution\e-TagReader\obj\x86\Debug\2CQR_Tagging_PrinterPT_G2000e.exe
+E:\2CQR\2CQR_Jewellery\Reias Jwlr\Modify\Tagging_Printer - Reia_resolution\e-TagReader\obj\x86\Debug\2CQR_Tagging_PrinterPT_G2000e.pdb
+D:\Tagging_Printer - Reia_resolution\e-TagReader\bin\x86\Debug\2CQR_Tagging_PrinterPT_G2000e.exe.config
+D:\Tagging_Printer - Reia_resolution\e-TagReader\bin\x86\Debug\2CQR_Tagging_PrinterPT_G2000e.exe
+D:\Tagging_Printer - Reia_resolution\e-TagReader\bin\x86\Debug\2CQR_Tagging_PrinterPT_G2000e.pdb
+D:\Tagging_Printer - Reia_resolution\e-TagReader\bin\x86\Debug\2CQRGConverter.dll
+D:\Tagging_Printer - Reia_resolution\e-TagReader\bin\x86\Debug\BouncyCastle.Crypto.dll
+D:\Tagging_Printer - Reia_resolution\e-TagReader\bin\x86\Debug\Csv.dll
+D:\Tagging_Printer - Reia_resolution\e-TagReader\bin\x86\Debug\FluentFTP.dll
+D:\Tagging_Printer - Reia_resolution\e-TagReader\bin\x86\Debug\Microsoft.DotNet.PlatformAbstractions.dll
+D:\Tagging_Printer - Reia_resolution\e-TagReader\bin\x86\Debug\Microsoft.Extensions.DependencyModel.dll
+D:\Tagging_Printer - Reia_resolution\e-TagReader\bin\x86\Debug\Newtonsoft.Json.dll
+D:\Tagging_Printer - Reia_resolution\e-TagReader\bin\x86\Debug\SdkApi.Core.dll
+D:\Tagging_Printer - Reia_resolution\e-TagReader\bin\x86\Debug\SdkApi.Desktop.dll
+D:\Tagging_Printer - Reia_resolution\e-TagReader\bin\x86\Debug\SdkApi.Desktop.Usb.dll
+D:\Tagging_Printer - Reia_resolution\e-TagReader\bin\x86\Debug\SharpSnmpLib.dll
+D:\Tagging_Printer - Reia_resolution\e-TagReader\bin\x86\Debug\Windows.winmd
+D:\Tagging_Printer - Reia_resolution\e-TagReader\bin\x86\Debug\System.Runtime.WindowsRuntime.dll
+D:\Tagging_Printer - Reia_resolution\e-TagReader\bin\x86\Debug\BouncyCastle.Crypto.xml
+D:\Tagging_Printer - Reia_resolution\e-TagReader\bin\x86\Debug\Csv.xml
+D:\Tagging_Printer - Reia_resolution\e-TagReader\bin\x86\Debug\FluentFTP.xml
+D:\Tagging_Printer - Reia_resolution\e-TagReader\bin\x86\Debug\Newtonsoft.Json.xml
+D:\Tagging_Printer - Reia_resolution\e-TagReader\bin\x86\Debug\SdkApi.Core.pdb
+D:\Tagging_Printer - Reia_resolution\e-TagReader\bin\x86\Debug\SdkApi.Core.xml
+D:\Tagging_Printer - Reia_resolution\e-TagReader\bin\x86\Debug\SdkApi.Desktop.pdb
+D:\Tagging_Printer - Reia_resolution\e-TagReader\bin\x86\Debug\SdkApi.Desktop.xml
+D:\Tagging_Printer - Reia_resolution\e-TagReader\bin\x86\Debug\SdkApi.Desktop.Usb.pdb
+D:\Tagging_Printer - Reia_resolution\e-TagReader\obj\x86\Debug\Tagging_PrinterPT_G2000e.Form2.resources
+D:\Tagging_Printer - Reia_resolution\e-TagReader\obj\x86\Debug\Tagging_PrinterPT_G2000e.Properties.Resources.resources
+D:\Tagging_Printer - Reia_resolution\e-TagReader\obj\x86\Debug\Tagging_PrinterPT_G2000e.csproj.GenerateResource.cache
+D:\Tagging_Printer - Reia_resolution\e-TagReader\obj\x86\Debug\Tagging_PrinterPT_G2000e.csproj.CoreCompileInputs.cache
+D:\Tagging_Printer - Reia_resolution\e-TagReader\obj\x86\Debug\Tagging_PrinterPT_G2000e.csproj.CopyComplete
+D:\Tagging_Printer - Reia_resolution\e-TagReader\obj\x86\Debug\2CQR_Tagging_PrinterPT_G2000e.exe
+D:\Tagging_Printer - Reia_resolution\e-TagReader\obj\x86\Debug\2CQR_Tagging_PrinterPT_G2000e.pdb
+D:\Tagging_Printer - Reia_resolution\e-TagReader\obj\x86\Debug\Tagging_PrinterPT_G2000e.csproj.AssemblyReference.cache
+D:\2CQR\2CQR_Jewellery\Reias Jwlr\Modify\Tagging_Printer - Reia_resolution\e-TagReader\bin\x86\Debug\2CQR_Tagging_PrinterPT_G2000e.exe.config
+D:\2CQR\2CQR_Jewellery\Reias Jwlr\Modify\Tagging_Printer - Reia_resolution\e-TagReader\bin\x86\Debug\2CQR_Tagging_PrinterPT_G2000e.exe
+D:\2CQR\2CQR_Jewellery\Reias Jwlr\Modify\Tagging_Printer - Reia_resolution\e-TagReader\bin\x86\Debug\2CQR_Tagging_PrinterPT_G2000e.pdb
+D:\2CQR\2CQR_Jewellery\Reias Jwlr\Modify\Tagging_Printer - Reia_resolution\e-TagReader\bin\x86\Debug\2CQRGConverter.dll
+D:\2CQR\2CQR_Jewellery\Reias Jwlr\Modify\Tagging_Printer - Reia_resolution\e-TagReader\bin\x86\Debug\2CQRSl.dll
+D:\2CQR\2CQR_Jewellery\Reias Jwlr\Modify\Tagging_Printer - Reia_resolution\e-TagReader\bin\x86\Debug\BouncyCastle.Crypto.dll
+D:\2CQR\2CQR_Jewellery\Reias Jwlr\Modify\Tagging_Printer - Reia_resolution\e-TagReader\bin\x86\Debug\Csv.dll
+D:\2CQR\2CQR_Jewellery\Reias Jwlr\Modify\Tagging_Printer - Reia_resolution\e-TagReader\bin\x86\Debug\FluentFTP.dll
+D:\2CQR\2CQR_Jewellery\Reias Jwlr\Modify\Tagging_Printer - Reia_resolution\e-TagReader\bin\x86\Debug\Microsoft.DotNet.PlatformAbstractions.dll
+D:\2CQR\2CQR_Jewellery\Reias Jwlr\Modify\Tagging_Printer - Reia_resolution\e-TagReader\bin\x86\Debug\Microsoft.Extensions.DependencyModel.dll
+D:\2CQR\2CQR_Jewellery\Reias Jwlr\Modify\Tagging_Printer - Reia_resolution\e-TagReader\bin\x86\Debug\Newtonsoft.Json.dll
+D:\2CQR\2CQR_Jewellery\Reias Jwlr\Modify\Tagging_Printer - Reia_resolution\e-TagReader\bin\x86\Debug\SdkApi.Core.dll
+D:\2CQR\2CQR_Jewellery\Reias Jwlr\Modify\Tagging_Printer - Reia_resolution\e-TagReader\bin\x86\Debug\SdkApi.Desktop.dll
+D:\2CQR\2CQR_Jewellery\Reias Jwlr\Modify\Tagging_Printer - Reia_resolution\e-TagReader\bin\x86\Debug\SdkApi.Desktop.Usb.dll
+D:\2CQR\2CQR_Jewellery\Reias Jwlr\Modify\Tagging_Printer - Reia_resolution\e-TagReader\bin\x86\Debug\SharpSnmpLib.dll
+D:\2CQR\2CQR_Jewellery\Reias Jwlr\Modify\Tagging_Printer - Reia_resolution\e-TagReader\bin\x86\Debug\Windows.winmd
+D:\2CQR\2CQR_Jewellery\Reias Jwlr\Modify\Tagging_Printer - Reia_resolution\e-TagReader\bin\x86\Debug\System.Runtime.WindowsRuntime.dll
+D:\2CQR\2CQR_Jewellery\Reias Jwlr\Modify\Tagging_Printer - Reia_resolution\e-TagReader\bin\x86\Debug\BouncyCastle.Crypto.xml
+D:\2CQR\2CQR_Jewellery\Reias Jwlr\Modify\Tagging_Printer - Reia_resolution\e-TagReader\bin\x86\Debug\Csv.xml
+D:\2CQR\2CQR_Jewellery\Reias Jwlr\Modify\Tagging_Printer - Reia_resolution\e-TagReader\bin\x86\Debug\FluentFTP.xml
+D:\2CQR\2CQR_Jewellery\Reias Jwlr\Modify\Tagging_Printer - Reia_resolution\e-TagReader\bin\x86\Debug\Newtonsoft.Json.xml
+D:\2CQR\2CQR_Jewellery\Reias Jwlr\Modify\Tagging_Printer - Reia_resolution\e-TagReader\bin\x86\Debug\SdkApi.Core.pdb
+D:\2CQR\2CQR_Jewellery\Reias Jwlr\Modify\Tagging_Printer - Reia_resolution\e-TagReader\bin\x86\Debug\SdkApi.Core.xml
+D:\2CQR\2CQR_Jewellery\Reias Jwlr\Modify\Tagging_Printer - Reia_resolution\e-TagReader\bin\x86\Debug\SdkApi.Desktop.pdb
+D:\2CQR\2CQR_Jewellery\Reias Jwlr\Modify\Tagging_Printer - Reia_resolution\e-TagReader\bin\x86\Debug\SdkApi.Desktop.xml
+D:\2CQR\2CQR_Jewellery\Reias Jwlr\Modify\Tagging_Printer - Reia_resolution\e-TagReader\bin\x86\Debug\SdkApi.Desktop.Usb.pdb
+D:\2CQR\2CQR_Jewellery\Reias Jwlr\Modify\Tagging_Printer - Reia_resolution\e-TagReader\obj\x86\Debug\Tagging_PrinterPT_G2000e.csproj.AssemblyReference.cache
+D:\2CQR\2CQR_Jewellery\Reias Jwlr\Modify\Tagging_Printer - Reia_resolution\e-TagReader\obj\x86\Debug\Tagging_PrinterPT_G2000e.Form2.resources
+D:\2CQR\2CQR_Jewellery\Reias Jwlr\Modify\Tagging_Printer - Reia_resolution\e-TagReader\obj\x86\Debug\Tagging_PrinterPT_G2000e.Properties.Resources.resources
+D:\2CQR\2CQR_Jewellery\Reias Jwlr\Modify\Tagging_Printer - Reia_resolution\e-TagReader\obj\x86\Debug\Tagging_PrinterPT_G2000e.csproj.GenerateResource.cache
+D:\2CQR\2CQR_Jewellery\Reias Jwlr\Modify\Tagging_Printer - Reia_resolution\e-TagReader\obj\x86\Debug\Tagging_PrinterPT_G2000e.csproj.CoreCompileInputs.cache
+D:\2CQR\2CQR_Jewellery\Reias Jwlr\Modify\Tagging_Printer - Reia_resolution\e-TagReader\obj\x86\Debug\Tagging_PrinterPT_G2000e.csproj.CopyComplete
+D:\2CQR\2CQR_Jewellery\Reias Jwlr\Modify\Tagging_Printer - Reia_resolution\e-TagReader\obj\x86\Debug\2CQR_Tagging_PrinterPT_G2000e.exe
+D:\2CQR\2CQR_Jewellery\Reias Jwlr\Modify\Tagging_Printer - Reia_resolution\e-TagReader\obj\x86\Debug\2CQR_Tagging_PrinterPT_G2000e.pdb
+D:\2CQR\2CQR_Jewellery\Ambika jewel\Tagging_Printer-Ambika\e-TagReader\bin\x86\Debug\2CQRGConverter.dll
+D:\2CQR\2CQR_Jewellery\Ambika jewel\Tagging_Printer-Ambika\e-TagReader\bin\x86\Debug\BouncyCastle.Crypto.dll
+D:\2CQR\2CQR_Jewellery\Ambika jewel\Tagging_Printer-Ambika\e-TagReader\bin\x86\Debug\Csv.dll
+D:\2CQR\2CQR_Jewellery\Ambika jewel\Tagging_Printer-Ambika\e-TagReader\bin\x86\Debug\FluentFTP.dll
+D:\2CQR\2CQR_Jewellery\Ambika jewel\Tagging_Printer-Ambika\e-TagReader\bin\x86\Debug\Microsoft.DotNet.PlatformAbstractions.dll
+D:\2CQR\2CQR_Jewellery\Ambika jewel\Tagging_Printer-Ambika\e-TagReader\bin\x86\Debug\Microsoft.Extensions.DependencyModel.dll
+D:\2CQR\2CQR_Jewellery\Ambika jewel\Tagging_Printer-Ambika\e-TagReader\bin\x86\Debug\Newtonsoft.Json.dll
+D:\2CQR\2CQR_Jewellery\Ambika jewel\Tagging_Printer-Ambika\e-TagReader\bin\x86\Debug\SdkApi.Core.dll
+D:\2CQR\2CQR_Jewellery\Ambika jewel\Tagging_Printer-Ambika\e-TagReader\bin\x86\Debug\SharpSnmpLib.dll
+D:\2CQR\2CQR_Jewellery\Ambika jewel\Tagging_Printer-Ambika\e-TagReader\bin\x86\Debug\Windows.winmd
+D:\2CQR\2CQR_Jewellery\Ambika jewel\Tagging_Printer-Ambika\e-TagReader\bin\x86\Debug\System.Runtime.WindowsRuntime.dll
+D:\2CQR\2CQR_Jewellery\Ambika jewel\Tagging_Printer-Ambika\e-TagReader\bin\x86\Debug\BouncyCastle.Crypto.xml
+D:\2CQR\2CQR_Jewellery\Ambika jewel\Tagging_Printer-Ambika\e-TagReader\bin\x86\Debug\Csv.xml
+D:\2CQR\2CQR_Jewellery\Ambika jewel\Tagging_Printer-Ambika\e-TagReader\bin\x86\Debug\FluentFTP.xml
+D:\2CQR\2CQR_Jewellery\Ambika jewel\Tagging_Printer-Ambika\e-TagReader\bin\x86\Debug\Newtonsoft.Json.xml
+D:\2CQR\2CQR_Jewellery\Ambika jewel\Tagging_Printer-Ambika\e-TagReader\bin\x86\Debug\SdkApi.Core.pdb
+D:\2CQR\2CQR_Jewellery\Ambika jewel\Tagging_Printer-Ambika\e-TagReader\bin\x86\Debug\SdkApi.Core.xml
+D:\2CQR\2CQR_Jewellery\Ambika jewel\Tagging_Printer-Ambika\e-TagReader\obj\x86\Debug\Tagging_PrinterPT_G2000e.csproj.GenerateResource.cache
+D:\2CQR\2CQR_Jewellery\Ambika jewel\Tagging_Printer-Ambika\e-TagReader\obj\x86\Debug\Tagging_PrinterPT_G2000e.csproj.CoreCompileInputs.cache
+D:\2CQR\2CQR_Jewellery\Ambika jewel\Tagging_Printer-Ambika\e-TagReader\obj\x86\Debug\Tagging_PrinterPT_G2000e.csproj.CopyComplete
+D:\2CQR\2CQR_Jewellery\Ambika jewel\Tagging_Printer-Ambika\e-TagReader\bin\x86\Debug\2CQRSl.dll
+D:\2CQR\2CQR_Jewellery\Ambika jewel\Tagging_Printer-Ambika\e-TagReader\obj\x86\Debug\2CQR_Tagging_Printer_PRNFile.exe.config
+D:\2CQR\2CQR_Jewellery\Ambika jewel\Tagging_Printer-Ambika\e-TagReader\obj\x86\Debug\_2CQR.Properties.Resources.resources
+D:\2CQR\2CQR_Jewellery\Ambika jewel\Tagging_Printer-Ambika\e-TagReader\bin\x86\Debug\2CQR_Tagging_Printer_PRNFile.exe.config
+D:\2CQR\2CQR_Jewellery\Ambika jewel\Tagging_Printer-Ambika\e-TagReader\bin\x86\Debug\2CQR_Tagging_Printer_PRNFile.exe
+D:\2CQR\2CQR_Jewellery\Ambika jewel\Tagging_Printer-Ambika\e-TagReader\bin\x86\Debug\2CQR_Tagging_Printer_PRNFile.pdb
+D:\2CQR\2CQR_Jewellery\Ambika jewel\Tagging_Printer-Ambika\e-TagReader\bin\x86\Debug\System.Collections.Specialized.dll
+D:\2CQR\2CQR_Jewellery\Ambika jewel\Tagging_Printer-Ambika\e-TagReader\bin\x86\Debug\System.Net.NameResolution.dll
+D:\2CQR\2CQR_Jewellery\Ambika jewel\Tagging_Printer-Ambika\e-TagReader\bin\x86\Debug\System.Net.Sockets.dll
+D:\2CQR\2CQR_Jewellery\Ambika jewel\Tagging_Printer-Ambika\e-TagReader\bin\x86\Debug\System.Runtime.InteropServices.RuntimeInformation.dll
+D:\2CQR\2CQR_Jewellery\Ambika jewel\Tagging_Printer-Ambika\e-TagReader\bin\x86\Debug\System.Xml.XmlDocument.dll
+D:\2CQR\2CQR_Jewellery\Ambika jewel\Tagging_Printer-Ambika\e-TagReader\obj\x86\Debug\2CQR_Tagging_Printer_PRNFile.exe
+D:\2CQR\2CQR_Jewellery\Ambika jewel\Tagging_Printer-Ambika\e-TagReader\obj\x86\Debug\2CQR_Tagging_Printer_PRNFile.pdb
+D:\2CQR\2CQR_Jewellery\Ambika jewel\Tagging_Printer-Ambika\e-TagReader\obj\x86\Debug\_2CQR.Form2.resources
+D:\2CQR\2CQR_Jewellery\Ambika jewel\Tagging_Printer-Ambika - Final\e-TagReader\bin\x86\Debug\2CQR_Tagging_Printer_PRNFile.exe.config
+D:\2CQR\2CQR_Jewellery\Ambika jewel\Tagging_Printer-Ambika - Final\e-TagReader\bin\x86\Debug\2CQR_Tagging_Printer_PRNFile.exe
+D:\2CQR\2CQR_Jewellery\Ambika jewel\Tagging_Printer-Ambika - Final\e-TagReader\bin\x86\Debug\2CQR_Tagging_Printer_PRNFile.pdb
+D:\2CQR\2CQR_Jewellery\Ambika jewel\Tagging_Printer-Ambika - Final\e-TagReader\bin\x86\Debug\2CQRGConverter.dll
+D:\2CQR\2CQR_Jewellery\Ambika jewel\Tagging_Printer-Ambika - Final\e-TagReader\bin\x86\Debug\BouncyCastle.Crypto.dll
+D:\2CQR\2CQR_Jewellery\Ambika jewel\Tagging_Printer-Ambika - Final\e-TagReader\bin\x86\Debug\Csv.dll
+D:\2CQR\2CQR_Jewellery\Ambika jewel\Tagging_Printer-Ambika - Final\e-TagReader\bin\x86\Debug\FluentFTP.dll
+D:\2CQR\2CQR_Jewellery\Ambika jewel\Tagging_Printer-Ambika - Final\e-TagReader\bin\x86\Debug\Microsoft.DotNet.PlatformAbstractions.dll
+D:\2CQR\2CQR_Jewellery\Ambika jewel\Tagging_Printer-Ambika - Final\e-TagReader\bin\x86\Debug\Microsoft.Extensions.DependencyModel.dll
+D:\2CQR\2CQR_Jewellery\Ambika jewel\Tagging_Printer-Ambika - Final\e-TagReader\bin\x86\Debug\Newtonsoft.Json.dll
+D:\2CQR\2CQR_Jewellery\Ambika jewel\Tagging_Printer-Ambika - Final\e-TagReader\bin\x86\Debug\SdkApi.Core.dll
+D:\2CQR\2CQR_Jewellery\Ambika jewel\Tagging_Printer-Ambika - Final\e-TagReader\bin\x86\Debug\SharpSnmpLib.dll
+D:\2CQR\2CQR_Jewellery\Ambika jewel\Tagging_Printer-Ambika - Final\e-TagReader\bin\x86\Debug\System.Collections.Specialized.dll
+D:\2CQR\2CQR_Jewellery\Ambika jewel\Tagging_Printer-Ambika - Final\e-TagReader\bin\x86\Debug\System.Net.NameResolution.dll
+D:\2CQR\2CQR_Jewellery\Ambika jewel\Tagging_Printer-Ambika - Final\e-TagReader\bin\x86\Debug\System.Net.Sockets.dll
+D:\2CQR\2CQR_Jewellery\Ambika jewel\Tagging_Printer-Ambika - Final\e-TagReader\bin\x86\Debug\System.Runtime.InteropServices.RuntimeInformation.dll
+D:\2CQR\2CQR_Jewellery\Ambika jewel\Tagging_Printer-Ambika - Final\e-TagReader\bin\x86\Debug\System.Xml.XmlDocument.dll
+D:\2CQR\2CQR_Jewellery\Ambika jewel\Tagging_Printer-Ambika - Final\e-TagReader\bin\x86\Debug\Windows.winmd
+D:\2CQR\2CQR_Jewellery\Ambika jewel\Tagging_Printer-Ambika - Final\e-TagReader\bin\x86\Debug\System.Runtime.WindowsRuntime.dll
+D:\2CQR\2CQR_Jewellery\Ambika jewel\Tagging_Printer-Ambika - Final\e-TagReader\bin\x86\Debug\BouncyCastle.Crypto.xml
+D:\2CQR\2CQR_Jewellery\Ambika jewel\Tagging_Printer-Ambika - Final\e-TagReader\bin\x86\Debug\Csv.xml
+D:\2CQR\2CQR_Jewellery\Ambika jewel\Tagging_Printer-Ambika - Final\e-TagReader\bin\x86\Debug\FluentFTP.xml
+D:\2CQR\2CQR_Jewellery\Ambika jewel\Tagging_Printer-Ambika - Final\e-TagReader\bin\x86\Debug\Newtonsoft.Json.xml
+D:\2CQR\2CQR_Jewellery\Ambika jewel\Tagging_Printer-Ambika - Final\e-TagReader\bin\x86\Debug\SdkApi.Core.pdb
+D:\2CQR\2CQR_Jewellery\Ambika jewel\Tagging_Printer-Ambika - Final\e-TagReader\bin\x86\Debug\SdkApi.Core.xml
+D:\2CQR\2CQR_Jewellery\Ambika jewel\Tagging_Printer-Ambika - Final\e-TagReader\obj\x86\Debug\2CQR_Tagging_Printer_PRNFile.exe.config
+D:\2CQR\2CQR_Jewellery\Ambika jewel\Tagging_Printer-Ambika - Final\e-TagReader\obj\x86\Debug\_2CQR.Form2.resources
+D:\2CQR\2CQR_Jewellery\Ambika jewel\Tagging_Printer-Ambika - Final\e-TagReader\obj\x86\Debug\_2CQR.Properties.Resources.resources
+D:\2CQR\2CQR_Jewellery\Ambika jewel\Tagging_Printer-Ambika - Final\e-TagReader\obj\x86\Debug\Tagging_PrinterPT_G2000e.csproj.GenerateResource.cache
+D:\2CQR\2CQR_Jewellery\Ambika jewel\Tagging_Printer-Ambika - Final\e-TagReader\obj\x86\Debug\Tagging_PrinterPT_G2000e.csproj.CoreCompileInputs.cache
+D:\2CQR\2CQR_Jewellery\Ambika jewel\Tagging_Printer-Ambika - Final\e-TagReader\obj\x86\Debug\Tagging_PrinterPT_G2000e.csproj.CopyComplete
+D:\2CQR\2CQR_Jewellery\Ambika jewel\Tagging_Printer-Ambika - Final\e-TagReader\obj\x86\Debug\2CQR_Tagging_Printer_PRNFile.exe
+D:\2CQR\2CQR_Jewellery\Ambika jewel\Tagging_Printer-Ambika - Final\e-TagReader\obj\x86\Debug\2CQR_Tagging_Printer_PRNFile.pdb
+D:\2CQR\2CQR_Jewellery\Ambika jewel\Tagging_Printer-Ambika - Final - Copy\e-TagReader\bin\x86\Debug\2CQR_Tagging_Printer_PRNFile.exe.config
+D:\2CQR\2CQR_Jewellery\Ambika jewel\Tagging_Printer-Ambika - Final - Copy\e-TagReader\bin\x86\Debug\2CQR_Tagging_Printer_PRNFile.exe
+D:\2CQR\2CQR_Jewellery\Ambika jewel\Tagging_Printer-Ambika - Final - Copy\e-TagReader\bin\x86\Debug\2CQR_Tagging_Printer_PRNFile.pdb
+D:\2CQR\2CQR_Jewellery\Ambika jewel\Tagging_Printer-Ambika - Final - Copy\e-TagReader\bin\x86\Debug\2CQRGConverter.dll
+D:\2CQR\2CQR_Jewellery\Ambika jewel\Tagging_Printer-Ambika - Final - Copy\e-TagReader\bin\x86\Debug\BouncyCastle.Crypto.dll
+D:\2CQR\2CQR_Jewellery\Ambika jewel\Tagging_Printer-Ambika - Final - Copy\e-TagReader\bin\x86\Debug\Csv.dll
+D:\2CQR\2CQR_Jewellery\Ambika jewel\Tagging_Printer-Ambika - Final - Copy\e-TagReader\bin\x86\Debug\FluentFTP.dll
+D:\2CQR\2CQR_Jewellery\Ambika jewel\Tagging_Printer-Ambika - Final - Copy\e-TagReader\bin\x86\Debug\Microsoft.DotNet.PlatformAbstractions.dll
+D:\2CQR\2CQR_Jewellery\Ambika jewel\Tagging_Printer-Ambika - Final - Copy\e-TagReader\bin\x86\Debug\Microsoft.Extensions.DependencyModel.dll
+D:\2CQR\2CQR_Jewellery\Ambika jewel\Tagging_Printer-Ambika - Final - Copy\e-TagReader\bin\x86\Debug\Newtonsoft.Json.dll
+D:\2CQR\2CQR_Jewellery\Ambika jewel\Tagging_Printer-Ambika - Final - Copy\e-TagReader\bin\x86\Debug\SdkApi.Core.dll
+D:\2CQR\2CQR_Jewellery\Ambika jewel\Tagging_Printer-Ambika - Final - Copy\e-TagReader\bin\x86\Debug\SharpSnmpLib.dll
+D:\2CQR\2CQR_Jewellery\Ambika jewel\Tagging_Printer-Ambika - Final - Copy\e-TagReader\bin\x86\Debug\System.Collections.Specialized.dll
+D:\2CQR\2CQR_Jewellery\Ambika jewel\Tagging_Printer-Ambika - Final - Copy\e-TagReader\bin\x86\Debug\System.Net.NameResolution.dll
+D:\2CQR\2CQR_Jewellery\Ambika jewel\Tagging_Printer-Ambika - Final - Copy\e-TagReader\bin\x86\Debug\System.Net.Sockets.dll
+D:\2CQR\2CQR_Jewellery\Ambika jewel\Tagging_Printer-Ambika - Final - Copy\e-TagReader\bin\x86\Debug\System.Runtime.InteropServices.RuntimeInformation.dll
+D:\2CQR\2CQR_Jewellery\Ambika jewel\Tagging_Printer-Ambika - Final - Copy\e-TagReader\bin\x86\Debug\System.Xml.XmlDocument.dll
+D:\2CQR\2CQR_Jewellery\Ambika jewel\Tagging_Printer-Ambika - Final - Copy\e-TagReader\bin\x86\Debug\Windows.winmd
+D:\2CQR\2CQR_Jewellery\Ambika jewel\Tagging_Printer-Ambika - Final - Copy\e-TagReader\bin\x86\Debug\System.Runtime.WindowsRuntime.dll
+D:\2CQR\2CQR_Jewellery\Ambika jewel\Tagging_Printer-Ambika - Final - Copy\e-TagReader\bin\x86\Debug\BouncyCastle.Crypto.xml
+D:\2CQR\2CQR_Jewellery\Ambika jewel\Tagging_Printer-Ambika - Final - Copy\e-TagReader\bin\x86\Debug\Csv.xml
+D:\2CQR\2CQR_Jewellery\Ambika jewel\Tagging_Printer-Ambika - Final - Copy\e-TagReader\bin\x86\Debug\FluentFTP.xml
+D:\2CQR\2CQR_Jewellery\Ambika jewel\Tagging_Printer-Ambika - Final - Copy\e-TagReader\bin\x86\Debug\Newtonsoft.Json.xml
+D:\2CQR\2CQR_Jewellery\Ambika jewel\Tagging_Printer-Ambika - Final - Copy\e-TagReader\bin\x86\Debug\SdkApi.Core.pdb
+D:\2CQR\2CQR_Jewellery\Ambika jewel\Tagging_Printer-Ambika - Final - Copy\e-TagReader\bin\x86\Debug\SdkApi.Core.xml
+D:\2CQR\2CQR_Jewellery\Ambika jewel\Tagging_Printer-Ambika - Final - Copy\e-TagReader\obj\x86\Debug\Tagging_PrinterPT_G2000e.csproj.AssemblyReference.cache
+D:\2CQR\2CQR_Jewellery\Ambika jewel\Tagging_Printer-Ambika - Final - Copy\e-TagReader\obj\x86\Debug\2CQR_Tagging_Printer_PRNFile.exe.config
+D:\2CQR\2CQR_Jewellery\Ambika jewel\Tagging_Printer-Ambika - Final - Copy\e-TagReader\obj\x86\Debug\_2CQR.Form2.resources
+D:\2CQR\2CQR_Jewellery\Ambika jewel\Tagging_Printer-Ambika - Final - Copy\e-TagReader\obj\x86\Debug\_2CQR.Properties.Resources.resources
+D:\2CQR\2CQR_Jewellery\Ambika jewel\Tagging_Printer-Ambika - Final - Copy\e-TagReader\obj\x86\Debug\Tagging_PrinterPT_G2000e.csproj.GenerateResource.cache
+D:\2CQR\2CQR_Jewellery\Ambika jewel\Tagging_Printer-Ambika - Final - Copy\e-TagReader\obj\x86\Debug\Tagging_PrinterPT_G2000e.csproj.CoreCompileInputs.cache
+D:\2CQR\2CQR_Jewellery\Ambika jewel\Tagging_Printer-Ambika - Final - Copy\e-TagReader\obj\x86\Debug\Tagging_PrinterPT_G2000e.csproj.CopyComplete
+D:\2CQR\2CQR_Jewellery\Ambika jewel\Tagging_Printer-Ambika - Final - Copy\e-TagReader\obj\x86\Debug\2CQR_Tagging_Printer_PRNFile.exe
+D:\2CQR\2CQR_Jewellery\Ambika jewel\Tagging_Printer-Ambika - Final - Copy\e-TagReader\obj\x86\Debug\2CQR_Tagging_Printer_PRNFile.pdb
+D:\2CQR\2CQR_Jewellery\Ambika jewel\Tagging_Printer-Ambika - Final\e-TagReader\obj\x86\Debug\Tagging_PrinterPT_G2000e.csproj.AssemblyReference.cache
+D:\2CQR\2CQR_Jewellery\Ambika jewel\Tagging_Printer-Ambika - Final\e-TagReader\bin\x86\Debug\2CQRSl.dll
+D:\Vignesh\D Folder\GitProject\Final_Backup\kiro\PRNfile\Tagging_Printer-Ambika - Final\e-TagReader\bin\x86\Debug\2CQR_Tagging_Printer_PRNFile.exe.config
+D:\Vignesh\D Folder\GitProject\Final_Backup\kiro\PRNfile\Tagging_Printer-Ambika - Final\e-TagReader\bin\x86\Debug\2CQR_Tagging_Printer_PRNFile.exe
+D:\Vignesh\D Folder\GitProject\Final_Backup\kiro\PRNfile\Tagging_Printer-Ambika - Final\e-TagReader\bin\x86\Debug\2CQR_Tagging_Printer_PRNFile.pdb
+D:\Vignesh\D Folder\GitProject\Final_Backup\kiro\PRNfile\Tagging_Printer-Ambika - Final\e-TagReader\bin\x86\Debug\2CQRGConverter.dll
+D:\Vignesh\D Folder\GitProject\Final_Backup\kiro\PRNfile\Tagging_Printer-Ambika - Final\e-TagReader\bin\x86\Debug\BouncyCastle.Crypto.dll
+D:\Vignesh\D Folder\GitProject\Final_Backup\kiro\PRNfile\Tagging_Printer-Ambika - Final\e-TagReader\bin\x86\Debug\Csv.dll
+D:\Vignesh\D Folder\GitProject\Final_Backup\kiro\PRNfile\Tagging_Printer-Ambika - Final\e-TagReader\bin\x86\Debug\FluentFTP.dll
+D:\Vignesh\D Folder\GitProject\Final_Backup\kiro\PRNfile\Tagging_Printer-Ambika - Final\e-TagReader\bin\x86\Debug\Microsoft.DotNet.PlatformAbstractions.dll
+D:\Vignesh\D Folder\GitProject\Final_Backup\kiro\PRNfile\Tagging_Printer-Ambika - Final\e-TagReader\bin\x86\Debug\Microsoft.Extensions.DependencyModel.dll
+D:\Vignesh\D Folder\GitProject\Final_Backup\kiro\PRNfile\Tagging_Printer-Ambika - Final\e-TagReader\bin\x86\Debug\Newtonsoft.Json.dll
+D:\Vignesh\D Folder\GitProject\Final_Backup\kiro\PRNfile\Tagging_Printer-Ambika - Final\e-TagReader\bin\x86\Debug\SdkApi.Core.dll
+D:\Vignesh\D Folder\GitProject\Final_Backup\kiro\PRNfile\Tagging_Printer-Ambika - Final\e-TagReader\bin\x86\Debug\SharpSnmpLib.dll
+D:\Vignesh\D Folder\GitProject\Final_Backup\kiro\PRNfile\Tagging_Printer-Ambika - Final\e-TagReader\bin\x86\Debug\System.Collections.Specialized.dll
+D:\Vignesh\D Folder\GitProject\Final_Backup\kiro\PRNfile\Tagging_Printer-Ambika - Final\e-TagReader\bin\x86\Debug\System.Net.NameResolution.dll
+D:\Vignesh\D Folder\GitProject\Final_Backup\kiro\PRNfile\Tagging_Printer-Ambika - Final\e-TagReader\bin\x86\Debug\System.Net.Sockets.dll
+D:\Vignesh\D Folder\GitProject\Final_Backup\kiro\PRNfile\Tagging_Printer-Ambika - Final\e-TagReader\bin\x86\Debug\System.Runtime.InteropServices.RuntimeInformation.dll
+D:\Vignesh\D Folder\GitProject\Final_Backup\kiro\PRNfile\Tagging_Printer-Ambika - Final\e-TagReader\bin\x86\Debug\System.Xml.XmlDocument.dll
+D:\Vignesh\D Folder\GitProject\Final_Backup\kiro\PRNfile\Tagging_Printer-Ambika - Final\e-TagReader\bin\x86\Debug\Windows.winmd
+D:\Vignesh\D Folder\GitProject\Final_Backup\kiro\PRNfile\Tagging_Printer-Ambika - Final\e-TagReader\bin\x86\Debug\System.Runtime.WindowsRuntime.dll
+D:\Vignesh\D Folder\GitProject\Final_Backup\kiro\PRNfile\Tagging_Printer-Ambika - Final\e-TagReader\bin\x86\Debug\BouncyCastle.Crypto.xml
+D:\Vignesh\D Folder\GitProject\Final_Backup\kiro\PRNfile\Tagging_Printer-Ambika - Final\e-TagReader\bin\x86\Debug\Csv.xml
+D:\Vignesh\D Folder\GitProject\Final_Backup\kiro\PRNfile\Tagging_Printer-Ambika - Final\e-TagReader\bin\x86\Debug\FluentFTP.xml
+D:\Vignesh\D Folder\GitProject\Final_Backup\kiro\PRNfile\Tagging_Printer-Ambika - Final\e-TagReader\bin\x86\Debug\Newtonsoft.Json.xml
+D:\Vignesh\D Folder\GitProject\Final_Backup\kiro\PRNfile\Tagging_Printer-Ambika - Final\e-TagReader\bin\x86\Debug\SdkApi.Core.pdb
+D:\Vignesh\D Folder\GitProject\Final_Backup\kiro\PRNfile\Tagging_Printer-Ambika - Final\e-TagReader\bin\x86\Debug\SdkApi.Core.xml
+D:\Vignesh\D Folder\GitProject\Final_Backup\kiro\PRNfile\Tagging_Printer-Ambika - Final\e-TagReader\obj\x86\Debug\Tagging_PrinterPT_G2000e.csproj.AssemblyReference.cache
+D:\Vignesh\D Folder\GitProject\Final_Backup\kiro\PRNfile\Tagging_Printer-Ambika - Final\e-TagReader\obj\x86\Debug\2CQR_Tagging_Printer_PRNFile.exe.config
+D:\Vignesh\D Folder\GitProject\Final_Backup\kiro\PRNfile\Tagging_Printer-Ambika - Final\e-TagReader\obj\x86\Debug\_2CQR.Form2.resources
+D:\Vignesh\D Folder\GitProject\Final_Backup\kiro\PRNfile\Tagging_Printer-Ambika - Final\e-TagReader\obj\x86\Debug\_2CQR.Properties.Resources.resources
+D:\Vignesh\D Folder\GitProject\Final_Backup\kiro\PRNfile\Tagging_Printer-Ambika - Final\e-TagReader\obj\x86\Debug\Tagging_PrinterPT_G2000e.csproj.GenerateResource.cache
+D:\Vignesh\D Folder\GitProject\Final_Backup\kiro\PRNfile\Tagging_Printer-Ambika - Final\e-TagReader\obj\x86\Debug\Tagging_PrinterPT_G2000e.csproj.CoreCompileInputs.cache
+D:\Vignesh\D Folder\GitProject\Final_Backup\kiro\PRNfile\Tagging_Printer-Ambika - Final\e-TagReader\obj\x86\Debug\Tagging_PrinterPT_G2000e.csproj.CopyComplete
+D:\Vignesh\D Folder\GitProject\Final_Backup\kiro\PRNfile\Tagging_Printer-Ambika - Final\e-TagReader\obj\x86\Debug\2CQR_Tagging_Printer_PRNFile.exe
+D:\Vignesh\D Folder\GitProject\Final_Backup\kiro\PRNfile\Tagging_Printer-Ambika - Final\e-TagReader\obj\x86\Debug\2CQR_Tagging_Printer_PRNFile.pdb
+D:\Vignesh\D Folder\GitProject\Final_Backup\kiro\PRNfile\Tagging_Printer-Ambika - Final\e-TagReader\bin\x86\Debug\2CQR.ico
+D:\Vignesh\D Folder\GitProject\Final_Backup\kiro\PRNfile\Tagging_Printer-Kahlji- Final\e-TagReader\bin\x86\Debug\2CQR.ico
+D:\Vignesh\D Folder\GitProject\Final_Backup\kiro\PRNfile\Tagging_Printer-Kahlji- Final\e-TagReader\bin\x86\Debug\2CQR_Tagging_Printer_PRNFile.exe.config
+D:\Vignesh\D Folder\GitProject\Final_Backup\kiro\PRNfile\Tagging_Printer-Kahlji- Final\e-TagReader\bin\x86\Debug\2CQR_Tagging_Printer_PRNFile.exe
+D:\Vignesh\D Folder\GitProject\Final_Backup\kiro\PRNfile\Tagging_Printer-Kahlji- Final\e-TagReader\bin\x86\Debug\2CQR_Tagging_Printer_PRNFile.pdb
+D:\Vignesh\D Folder\GitProject\Final_Backup\kiro\PRNfile\Tagging_Printer-Kahlji- Final\e-TagReader\bin\x86\Debug\2CQRGConverter.dll
+D:\Vignesh\D Folder\GitProject\Final_Backup\kiro\PRNfile\Tagging_Printer-Kahlji- Final\e-TagReader\bin\x86\Debug\BouncyCastle.Crypto.dll
+D:\Vignesh\D Folder\GitProject\Final_Backup\kiro\PRNfile\Tagging_Printer-Kahlji- Final\e-TagReader\bin\x86\Debug\Csv.dll
+D:\Vignesh\D Folder\GitProject\Final_Backup\kiro\PRNfile\Tagging_Printer-Kahlji- Final\e-TagReader\bin\x86\Debug\FluentFTP.dll
+D:\Vignesh\D Folder\GitProject\Final_Backup\kiro\PRNfile\Tagging_Printer-Kahlji- Final\e-TagReader\bin\x86\Debug\Microsoft.DotNet.PlatformAbstractions.dll
+D:\Vignesh\D Folder\GitProject\Final_Backup\kiro\PRNfile\Tagging_Printer-Kahlji- Final\e-TagReader\bin\x86\Debug\Microsoft.Extensions.DependencyModel.dll
+D:\Vignesh\D Folder\GitProject\Final_Backup\kiro\PRNfile\Tagging_Printer-Kahlji- Final\e-TagReader\bin\x86\Debug\Newtonsoft.Json.dll
+D:\Vignesh\D Folder\GitProject\Final_Backup\kiro\PRNfile\Tagging_Printer-Kahlji- Final\e-TagReader\bin\x86\Debug\SdkApi.Core.dll
+D:\Vignesh\D Folder\GitProject\Final_Backup\kiro\PRNfile\Tagging_Printer-Kahlji- Final\e-TagReader\bin\x86\Debug\SharpSnmpLib.dll
+D:\Vignesh\D Folder\GitProject\Final_Backup\kiro\PRNfile\Tagging_Printer-Kahlji- Final\e-TagReader\bin\x86\Debug\System.Collections.Specialized.dll
+D:\Vignesh\D Folder\GitProject\Final_Backup\kiro\PRNfile\Tagging_Printer-Kahlji- Final\e-TagReader\bin\x86\Debug\System.Net.NameResolution.dll
+D:\Vignesh\D Folder\GitProject\Final_Backup\kiro\PRNfile\Tagging_Printer-Kahlji- Final\e-TagReader\bin\x86\Debug\System.Net.Sockets.dll
+D:\Vignesh\D Folder\GitProject\Final_Backup\kiro\PRNfile\Tagging_Printer-Kahlji- Final\e-TagReader\bin\x86\Debug\System.Runtime.InteropServices.RuntimeInformation.dll
+D:\Vignesh\D Folder\GitProject\Final_Backup\kiro\PRNfile\Tagging_Printer-Kahlji- Final\e-TagReader\bin\x86\Debug\System.Xml.XmlDocument.dll
+D:\Vignesh\D Folder\GitProject\Final_Backup\kiro\PRNfile\Tagging_Printer-Kahlji- Final\e-TagReader\bin\x86\Debug\Windows.winmd
+D:\Vignesh\D Folder\GitProject\Final_Backup\kiro\PRNfile\Tagging_Printer-Kahlji- Final\e-TagReader\bin\x86\Debug\System.Runtime.WindowsRuntime.dll
+D:\Vignesh\D Folder\GitProject\Final_Backup\kiro\PRNfile\Tagging_Printer-Kahlji- Final\e-TagReader\bin\x86\Debug\BouncyCastle.Crypto.xml
+D:\Vignesh\D Folder\GitProject\Final_Backup\kiro\PRNfile\Tagging_Printer-Kahlji- Final\e-TagReader\bin\x86\Debug\Csv.xml
+D:\Vignesh\D Folder\GitProject\Final_Backup\kiro\PRNfile\Tagging_Printer-Kahlji- Final\e-TagReader\bin\x86\Debug\FluentFTP.xml
+D:\Vignesh\D Folder\GitProject\Final_Backup\kiro\PRNfile\Tagging_Printer-Kahlji- Final\e-TagReader\bin\x86\Debug\Newtonsoft.Json.xml
+D:\Vignesh\D Folder\GitProject\Final_Backup\kiro\PRNfile\Tagging_Printer-Kahlji- Final\e-TagReader\bin\x86\Debug\SdkApi.Core.pdb
+D:\Vignesh\D Folder\GitProject\Final_Backup\kiro\PRNfile\Tagging_Printer-Kahlji- Final\e-TagReader\bin\x86\Debug\SdkApi.Core.xml
+D:\Vignesh\D Folder\GitProject\Final_Backup\kiro\PRNfile\Tagging_Printer-Kahlji- Final\e-TagReader\obj\x86\Debug\2CQR_Tagging_Printer_PRNFile.exe.config
+D:\Vignesh\D Folder\GitProject\Final_Backup\kiro\PRNfile\Tagging_Printer-Kahlji- Final\e-TagReader\obj\x86\Debug\_2CQR.Form2.resources
+D:\Vignesh\D Folder\GitProject\Final_Backup\kiro\PRNfile\Tagging_Printer-Kahlji- Final\e-TagReader\obj\x86\Debug\_2CQR.Properties.Resources.resources
+D:\Vignesh\D Folder\GitProject\Final_Backup\kiro\PRNfile\Tagging_Printer-Kahlji- Final\e-TagReader\obj\x86\Debug\Tagging_PrinterPT_G2000e.csproj.GenerateResource.cache
+D:\Vignesh\D Folder\GitProject\Final_Backup\kiro\PRNfile\Tagging_Printer-Kahlji- Final\e-TagReader\obj\x86\Debug\Tagging_PrinterPT_G2000e.csproj.CoreCompileInputs.cache
+D:\Vignesh\D Folder\GitProject\Final_Backup\kiro\PRNfile\Tagging_Printer-Kahlji- Final\e-TagReader\obj\x86\Debug\Tagging_PrinterPT_G2000e.csproj.CopyComplete
+D:\Vignesh\D Folder\GitProject\Final_Backup\kiro\PRNfile\Tagging_Printer-Kahlji- Final\e-TagReader\obj\x86\Debug\2CQR_Tagging_Printer_PRNFile.exe
+D:\Vignesh\D Folder\GitProject\Final_Backup\kiro\PRNfile\Tagging_Printer-Kahlji- Final\e-TagReader\obj\x86\Debug\2CQR_Tagging_Printer_PRNFile.pdb

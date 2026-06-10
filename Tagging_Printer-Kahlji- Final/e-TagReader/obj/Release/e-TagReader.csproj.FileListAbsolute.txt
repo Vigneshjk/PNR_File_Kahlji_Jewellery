@@ -1,0 +1,176 @@
+E:\MyProject\Gate Sensor 2cqr\Modify\e-TagReader\e-TagReader\bin\Release\e-TagReader.exe.config
+E:\MyProject\Gate Sensor 2cqr\Modify\e-TagReader\e-TagReader\bin\Release\e-TagReader.exe
+E:\MyProject\Gate Sensor 2cqr\Modify\e-TagReader\e-TagReader\bin\Release\e-TagReader.pdb
+E:\MyProject\Gate Sensor 2cqr\Modify\e-TagReader\e-TagReader\bin\Release\2CQRGConverter.dll
+E:\MyProject\Gate Sensor 2cqr\Modify\e-TagReader\e-TagReader\bin\Release\Bunifu_UI_v1.52.dll
+E:\MyProject\Gate Sensor 2cqr\Modify\e-TagReader\e-TagReader\bin\Release\CustomControl.dll
+E:\MyProject\Gate Sensor 2cqr\Modify\e-TagReader\e-TagReader\obj\Release\e_TagReader.FrmDefineDataBase.resources
+E:\MyProject\Gate Sensor 2cqr\Modify\e-TagReader\e-TagReader\obj\Release\e_TagReader.FrmLogin.resources
+E:\MyProject\Gate Sensor 2cqr\Modify\e-TagReader\e-TagReader\obj\Release\e_TagReader.FrmMain.resources
+E:\MyProject\Gate Sensor 2cqr\Modify\e-TagReader\e-TagReader\obj\Release\e_TagReader.FrmReport.resources
+E:\MyProject\Gate Sensor 2cqr\Modify\e-TagReader\e-TagReader\obj\Release\e_TagReader.Properties.Resources.resources
+E:\MyProject\Gate Sensor 2cqr\Modify\e-TagReader\e-TagReader\obj\Release\e-TagReader.csproj.GenerateResource.cache
+E:\MyProject\Gate Sensor 2cqr\Modify\e-TagReader\e-TagReader\obj\Release\e-TagReader.csproj.CoreCompileInputs.cache
+E:\MyProject\Gate Sensor 2cqr\Modify\e-TagReader\e-TagReader\obj\Release\e-TagReader.csproj.CopyComplete
+E:\MyProject\Gate Sensor 2cqr\Modify\e-TagReader\e-TagReader\obj\Release\e-TagReader.exe
+E:\MyProject\Gate Sensor 2cqr\Modify\e-TagReader\e-TagReader\obj\Release\e-TagReader.pdb
+E:\MyProject\Gate Sensor 2cqr\Modify\e-TagReader\e-TagReader\obj\Release\e_TagReader.FrmCortonBox.resources
+E:\MyProject\Gate Sensor 2cqr\Modify\e-TagReader - Copy\e-TagReader\obj\Release\e-TagReader.csprojAssemblyReference.cache
+E:\MyProject\Gate Sensor 2cqr\Modify\e-TagReader - Copy\e-TagReader\obj\Release\e_TagReader.FrmCortonBox.resources
+E:\MyProject\Gate Sensor 2cqr\Modify\e-TagReader - Copy\e-TagReader\obj\Release\e_TagReader.FrmCartonEntry.resources
+E:\MyProject\Gate Sensor 2cqr\Modify\e-TagReader - Copy\e-TagReader\obj\Release\e_TagReader.FrmDefineDataBase.resources
+E:\MyProject\Gate Sensor 2cqr\Modify\e-TagReader - Copy\e-TagReader\obj\Release\e_TagReader.FrmLogin.resources
+E:\MyProject\Gate Sensor 2cqr\Modify\e-TagReader - Copy\e-TagReader\obj\Release\e_TagReader.FrmMain.resources
+E:\MyProject\Gate Sensor 2cqr\Modify\e-TagReader - Copy\e-TagReader\obj\Release\e_TagReader.FrmReport.resources
+E:\MyProject\Gate Sensor 2cqr\Modify\e-TagReader - Copy\e-TagReader\obj\Release\e_TagReader.Properties.Resources.resources
+E:\MyProject\Gate Sensor 2cqr\Modify\e-TagReader - Copy\e-TagReader\obj\Release\e-TagReader.csproj.GenerateResource.cache
+E:\MyProject\Gate Sensor 2cqr\Modify\e-TagReader - Copy\e-TagReader\obj\Release\e-TagReader.csproj.CoreCompileInputs.cache
+E:\MyProject\Gate Sensor 2cqr\Modify\e-TagReader - Copy\e-TagReader\obj\Release\e-TagReader.exe
+E:\MyProject\Gate Sensor 2cqr\Modify\e-TagReader - Copy\e-TagReader\obj\Release\e-TagReader.pdb
+E:\MyProject\Gate Sensor 2cqr\Modify\e-TagReader - Copy\e-TagReader\bin\Release\e-TagReader.exe.config
+E:\MyProject\Gate Sensor 2cqr\Modify\e-TagReader - Copy\e-TagReader\bin\Release\e-TagReader.exe
+E:\MyProject\Gate Sensor 2cqr\Modify\e-TagReader - Copy\e-TagReader\bin\Release\e-TagReader.pdb
+E:\MyProject\Gate Sensor 2cqr\Modify\e-TagReader - Copy\e-TagReader\bin\Release\2CQRGConverter.dll
+E:\MyProject\Gate Sensor 2cqr\Modify\e-TagReader - Copy\e-TagReader\bin\Release\Bunifu_UI_v1.52.dll
+E:\MyProject\Gate Sensor 2cqr\Modify\e-TagReader - Copy\e-TagReader\bin\Release\CustomControl.dll
+E:\MyProject\Gate Sensor 2cqr\Modify\e-TagReader - Copy\e-TagReader\obj\Release\e-TagReader.csproj.CopyComplete
+E:\MyProject\Gate Sensor 2cqr\Modify\e-TagReader\e-TagReader\obj\Release\e_TagReader.FrmCartonEntry.resources
+E:\2CQR\Gate Sensor 2cqr\Modify\e-TagReader\e-TagReader\bin\Release\e-TagReader.exe.config
+E:\2CQR\Gate Sensor 2cqr\Modify\e-TagReader\e-TagReader\bin\Release\e-TagReader.exe
+E:\2CQR\Gate Sensor 2cqr\Modify\e-TagReader\e-TagReader\bin\Release\e-TagReader.pdb
+E:\2CQR\Gate Sensor 2cqr\Modify\e-TagReader\e-TagReader\bin\Release\2CQRGConverter.dll
+E:\2CQR\Gate Sensor 2cqr\Modify\e-TagReader\e-TagReader\bin\Release\CustomControl.dll
+E:\2CQR\Gate Sensor 2cqr\Modify\e-TagReader\e-TagReader\obj\Release\e-TagReader.csprojAssemblyReference.cache
+E:\2CQR\Gate Sensor 2cqr\Modify\e-TagReader\e-TagReader\obj\Release\e_TagReader.FrmCortonBox.resources
+E:\2CQR\Gate Sensor 2cqr\Modify\e-TagReader\e-TagReader\obj\Release\e_TagReader.FrmCartonEntry.resources
+E:\2CQR\Gate Sensor 2cqr\Modify\e-TagReader\e-TagReader\obj\Release\e_TagReader.FrmDefineDataBase.resources
+E:\2CQR\Gate Sensor 2cqr\Modify\e-TagReader\e-TagReader\obj\Release\e_TagReader.FrmLogin.resources
+E:\2CQR\Gate Sensor 2cqr\Modify\e-TagReader\e-TagReader\obj\Release\e_TagReader.FrmMain.resources
+E:\2CQR\Gate Sensor 2cqr\Modify\e-TagReader\e-TagReader\obj\Release\e_TagReader.FrmReport.resources
+E:\2CQR\Gate Sensor 2cqr\Modify\e-TagReader\e-TagReader\obj\Release\e_TagReader.Properties.Resources.resources
+E:\2CQR\Gate Sensor 2cqr\Modify\e-TagReader\e-TagReader\obj\Release\e-TagReader.csproj.GenerateResource.cache
+E:\2CQR\Gate Sensor 2cqr\Modify\e-TagReader\e-TagReader\obj\Release\e-TagReader.csproj.CoreCompileInputs.cache
+E:\2CQR\Gate Sensor 2cqr\Modify\e-TagReader\e-TagReader\obj\Release\e-TagReader.csproj.CopyComplete
+E:\2CQR\Gate Sensor 2cqr\Modify\e-TagReader\e-TagReader\obj\Release\e-TagReader.exe
+E:\2CQR\Gate Sensor 2cqr\Modify\e-TagReader\e-TagReader\obj\Release\e-TagReader.pdb
+E:\2CQR\NamaShree\Modify\e-TagReader\e-TagReader\obj\Release\e-TagReader.csprojAssemblyReference.cache
+E:\2CQR\NamaShree\Modify\e-TagReader\e-TagReader\obj\Release\e_TagReader.FrmCortonBox.resources
+E:\2CQR\NamaShree\Modify\e-TagReader\e-TagReader\obj\Release\e_TagReader.FrmCartonEntry.resources
+E:\2CQR\NamaShree\Modify\e-TagReader\e-TagReader\obj\Release\e_TagReader.FrmDefineDataBase.resources
+E:\2CQR\NamaShree\Modify\e-TagReader\e-TagReader\obj\Release\e_TagReader.FrmInventoryTray.resources
+E:\2CQR\NamaShree\Modify\e-TagReader\e-TagReader\obj\Release\e_TagReader.FrmLogin.resources
+E:\2CQR\NamaShree\Modify\e-TagReader\e-TagReader\obj\Release\e_TagReader.FrmMain.resources
+E:\2CQR\NamaShree\Modify\e-TagReader\e-TagReader\obj\Release\e_TagReader.FrmReport.resources
+E:\2CQR\NamaShree\Modify\e-TagReader\e-TagReader\obj\Release\e_TagReader.Properties.Resources.resources
+E:\2CQR\NamaShree\Modify\e-TagReader\e-TagReader\obj\Release\e-TagReader.csproj.GenerateResource.cache
+E:\2CQR\NamaShree\Modify\e-TagReader\e-TagReader\obj\Release\e-TagReader.csproj.CoreCompileInputs.cache
+E:\2CQR\NamaShree\Modify\e-TagReader\e-TagReader\obj\Release\e-TagReader.exe
+E:\2CQR\NamaShree\Modify\e-TagReader\e-TagReader\obj\Release\e-TagReader.pdb
+E:\2CQR\NamaShree\Modify\e-TagReader\e-TagReader\bin\Release\e-TagReader.exe.config
+E:\2CQR\NamaShree\Modify\e-TagReader\e-TagReader\bin\Release\e-TagReader.exe
+E:\2CQR\NamaShree\Modify\e-TagReader\e-TagReader\bin\Release\e-TagReader.pdb
+E:\2CQR\NamaShree\Modify\e-TagReader\e-TagReader\bin\Release\Newtonsoft.Json.dll
+E:\2CQR\NamaShree\Modify\e-TagReader\e-TagReader\obj\Release\e-TagReader.csproj.CopyComplete
+E:\2CQR\NamaShree\Modify\e-TagReader\e-TagReader\bin\Release\2CQRSl.dll
+E:\2CQR\IP Jwellary\Modify\e-TagReader\e-TagReader\bin\Release\e-TagReader.exe.config
+E:\2CQR\IP Jwellary\Modify\e-TagReader\e-TagReader\bin\Release\e-TagReader.exe
+E:\2CQR\IP Jwellary\Modify\e-TagReader\e-TagReader\bin\Release\e-TagReader.pdb
+E:\2CQR\IP Jwellary\Modify\e-TagReader\e-TagReader\bin\Release\2CQRSl.dll
+E:\2CQR\IP Jwellary\Modify\e-TagReader\e-TagReader\bin\Release\Newtonsoft.Json.dll
+E:\2CQR\IP Jwellary\Modify\e-TagReader\e-TagReader\obj\Release\e-TagReader.csprojAssemblyReference.cache
+E:\2CQR\IP Jwellary\Modify\e-TagReader\e-TagReader\obj\Release\e_TagReader.FrmCortonBox.resources
+E:\2CQR\IP Jwellary\Modify\e-TagReader\e-TagReader\obj\Release\e_TagReader.FrmCartonEntry.resources
+E:\2CQR\IP Jwellary\Modify\e-TagReader\e-TagReader\obj\Release\e_TagReader.FrmDefineDataBase.resources
+E:\2CQR\IP Jwellary\Modify\e-TagReader\e-TagReader\obj\Release\e_TagReader.FrmInventoryTray_IPJ.resources
+E:\2CQR\IP Jwellary\Modify\e-TagReader\e-TagReader\obj\Release\e_TagReader.FrmInventoryTray.resources
+E:\2CQR\IP Jwellary\Modify\e-TagReader\e-TagReader\obj\Release\e_TagReader.FrmLogin.resources
+E:\2CQR\IP Jwellary\Modify\e-TagReader\e-TagReader\obj\Release\e_TagReader.FrmMain.resources
+E:\2CQR\IP Jwellary\Modify\e-TagReader\e-TagReader\obj\Release\e_TagReader.FrmReport.resources
+E:\2CQR\IP Jwellary\Modify\e-TagReader\e-TagReader\obj\Release\e_TagReader.Properties.Resources.resources
+E:\2CQR\IP Jwellary\Modify\e-TagReader\e-TagReader\obj\Release\e-TagReader.csproj.GenerateResource.cache
+E:\2CQR\IP Jwellary\Modify\e-TagReader\e-TagReader\obj\Release\e-TagReader.csproj.CoreCompileInputs.cache
+E:\2CQR\IP Jwellary\Modify\e-TagReader\e-TagReader\obj\Release\e-TagReader.csproj.CopyComplete
+E:\2CQR\IP Jwellary\Modify\e-TagReader\e-TagReader\obj\Release\e-TagReader.exe
+E:\2CQR\IP Jwellary\Modify\e-TagReader\e-TagReader\obj\Release\e-TagReader.pdb
+E:\2CQR\IP Jwellary\Modify\Tagging\e-TagReader\bin\Release\e-TagReader.exe.config
+E:\2CQR\IP Jwellary\Modify\Tagging\e-TagReader\bin\Release\e-TagReader.exe
+E:\2CQR\IP Jwellary\Modify\Tagging\e-TagReader\bin\Release\e-TagReader.pdb
+E:\2CQR\IP Jwellary\Modify\Tagging\e-TagReader\bin\Release\2CQRSl.dll
+E:\2CQR\IP Jwellary\Modify\Tagging\e-TagReader\bin\Release\BouncyCastle.Crypto.dll
+E:\2CQR\IP Jwellary\Modify\Tagging\e-TagReader\bin\Release\Csv.dll
+E:\2CQR\IP Jwellary\Modify\Tagging\e-TagReader\bin\Release\FluentFTP.dll
+E:\2CQR\IP Jwellary\Modify\Tagging\e-TagReader\bin\Release\Microsoft.DotNet.PlatformAbstractions.dll
+E:\2CQR\IP Jwellary\Modify\Tagging\e-TagReader\bin\Release\Microsoft.Extensions.DependencyModel.dll
+E:\2CQR\IP Jwellary\Modify\Tagging\e-TagReader\bin\Release\Newtonsoft.Json.dll
+E:\2CQR\IP Jwellary\Modify\Tagging\e-TagReader\bin\Release\SdkApi.Core.dll
+E:\2CQR\IP Jwellary\Modify\Tagging\e-TagReader\bin\Release\SdkApi.Desktop.dll
+E:\2CQR\IP Jwellary\Modify\Tagging\e-TagReader\bin\Release\SdkApi.Desktop.Usb.dll
+E:\2CQR\IP Jwellary\Modify\Tagging\e-TagReader\bin\Release\SharpSnmpLib.dll
+E:\2CQR\IP Jwellary\Modify\Tagging\e-TagReader\bin\Release\Windows.winmd
+E:\2CQR\IP Jwellary\Modify\Tagging\e-TagReader\bin\Release\System.Runtime.WindowsRuntime.dll
+E:\2CQR\IP Jwellary\Modify\Tagging\e-TagReader\bin\Release\BouncyCastle.Crypto.xml
+E:\2CQR\IP Jwellary\Modify\Tagging\e-TagReader\bin\Release\Csv.xml
+E:\2CQR\IP Jwellary\Modify\Tagging\e-TagReader\bin\Release\FluentFTP.xml
+E:\2CQR\IP Jwellary\Modify\Tagging\e-TagReader\bin\Release\Newtonsoft.Json.xml
+E:\2CQR\IP Jwellary\Modify\Tagging\e-TagReader\bin\Release\SdkApi.Core.pdb
+E:\2CQR\IP Jwellary\Modify\Tagging\e-TagReader\bin\Release\SdkApi.Core.xml
+E:\2CQR\IP Jwellary\Modify\Tagging\e-TagReader\bin\Release\SdkApi.Desktop.pdb
+E:\2CQR\IP Jwellary\Modify\Tagging\e-TagReader\bin\Release\SdkApi.Desktop.xml
+E:\2CQR\IP Jwellary\Modify\Tagging\e-TagReader\bin\Release\SdkApi.Desktop.Usb.pdb
+E:\2CQR\IP Jwellary\Modify\Tagging\e-TagReader\obj\Release\e-TagReader.csprojAssemblyReference.cache
+E:\2CQR\IP Jwellary\Modify\Tagging\e-TagReader\obj\Release\e_TagReader.FrmCortonBox.resources
+E:\2CQR\IP Jwellary\Modify\Tagging\e-TagReader\obj\Release\e_TagReader.FrmCartonEntry.resources
+E:\2CQR\IP Jwellary\Modify\Tagging\e-TagReader\obj\Release\e_TagReader.FrmDefineDataBase.resources
+E:\2CQR\IP Jwellary\Modify\Tagging\e-TagReader\obj\Release\e_TagReader.FrmInventoryTray_IPJ.resources
+E:\2CQR\IP Jwellary\Modify\Tagging\e-TagReader\obj\Release\e_TagReader.FrmInventoryTray.resources
+E:\2CQR\IP Jwellary\Modify\Tagging\e-TagReader\obj\Release\e_TagReader.FrmLogin.resources
+E:\2CQR\IP Jwellary\Modify\Tagging\e-TagReader\obj\Release\e_TagReader.FrmMain.resources
+E:\2CQR\IP Jwellary\Modify\Tagging\e-TagReader\obj\Release\e_TagReader.FrmReport.resources
+E:\2CQR\IP Jwellary\Modify\Tagging\e-TagReader\obj\Release\e_TagReader.FrmTagPrinting_IPJ.resources
+E:\2CQR\IP Jwellary\Modify\Tagging\e-TagReader\obj\Release\e_TagReader.Properties.Resources.resources
+E:\2CQR\IP Jwellary\Modify\Tagging\e-TagReader\obj\Release\e-TagReader.csproj.GenerateResource.cache
+E:\2CQR\IP Jwellary\Modify\Tagging\e-TagReader\obj\Release\e-TagReader.csproj.CoreCompileInputs.cache
+E:\2CQR\IP Jwellary\Modify\Tagging\e-TagReader\obj\Release\e-TagReader.csproj.CopyComplete
+E:\2CQR\IP Jwellary\Modify\Tagging\e-TagReader\obj\Release\e-TagReader.exe
+E:\2CQR\IP Jwellary\Modify\Tagging\e-TagReader\obj\Release\e-TagReader.pdb
+E:\2CQR\IP Jwellary\Modify\Tagging_Printer\e-TagReader\bin\Release\e-TagReader.exe.config
+E:\2CQR\IP Jwellary\Modify\Tagging_Printer\e-TagReader\bin\Release\e-TagReader.exe
+E:\2CQR\IP Jwellary\Modify\Tagging_Printer\e-TagReader\bin\Release\e-TagReader.pdb
+E:\2CQR\IP Jwellary\Modify\Tagging_Printer\e-TagReader\bin\Release\2CQRSl.dll
+E:\2CQR\IP Jwellary\Modify\Tagging_Printer\e-TagReader\bin\Release\BouncyCastle.Crypto.dll
+E:\2CQR\IP Jwellary\Modify\Tagging_Printer\e-TagReader\bin\Release\Csv.dll
+E:\2CQR\IP Jwellary\Modify\Tagging_Printer\e-TagReader\bin\Release\FluentFTP.dll
+E:\2CQR\IP Jwellary\Modify\Tagging_Printer\e-TagReader\bin\Release\Microsoft.DotNet.PlatformAbstractions.dll
+E:\2CQR\IP Jwellary\Modify\Tagging_Printer\e-TagReader\bin\Release\Microsoft.Extensions.DependencyModel.dll
+E:\2CQR\IP Jwellary\Modify\Tagging_Printer\e-TagReader\bin\Release\Newtonsoft.Json.dll
+E:\2CQR\IP Jwellary\Modify\Tagging_Printer\e-TagReader\bin\Release\SdkApi.Core.dll
+E:\2CQR\IP Jwellary\Modify\Tagging_Printer\e-TagReader\bin\Release\SdkApi.Desktop.dll
+E:\2CQR\IP Jwellary\Modify\Tagging_Printer\e-TagReader\bin\Release\SdkApi.Desktop.Usb.dll
+E:\2CQR\IP Jwellary\Modify\Tagging_Printer\e-TagReader\bin\Release\SharpSnmpLib.dll
+E:\2CQR\IP Jwellary\Modify\Tagging_Printer\e-TagReader\bin\Release\Windows.winmd
+E:\2CQR\IP Jwellary\Modify\Tagging_Printer\e-TagReader\bin\Release\System.Runtime.WindowsRuntime.dll
+E:\2CQR\IP Jwellary\Modify\Tagging_Printer\e-TagReader\bin\Release\BouncyCastle.Crypto.xml
+E:\2CQR\IP Jwellary\Modify\Tagging_Printer\e-TagReader\bin\Release\Csv.xml
+E:\2CQR\IP Jwellary\Modify\Tagging_Printer\e-TagReader\bin\Release\FluentFTP.xml
+E:\2CQR\IP Jwellary\Modify\Tagging_Printer\e-TagReader\bin\Release\Newtonsoft.Json.xml
+E:\2CQR\IP Jwellary\Modify\Tagging_Printer\e-TagReader\bin\Release\SdkApi.Core.pdb
+E:\2CQR\IP Jwellary\Modify\Tagging_Printer\e-TagReader\bin\Release\SdkApi.Core.xml
+E:\2CQR\IP Jwellary\Modify\Tagging_Printer\e-TagReader\bin\Release\SdkApi.Desktop.pdb
+E:\2CQR\IP Jwellary\Modify\Tagging_Printer\e-TagReader\bin\Release\SdkApi.Desktop.xml
+E:\2CQR\IP Jwellary\Modify\Tagging_Printer\e-TagReader\bin\Release\SdkApi.Desktop.Usb.pdb
+E:\2CQR\IP Jwellary\Modify\Tagging_Printer\e-TagReader\obj\Release\e-TagReader.csprojAssemblyReference.cache
+E:\2CQR\IP Jwellary\Modify\Tagging_Printer\e-TagReader\obj\Release\e_TagReader.FrmCortonBox.resources
+E:\2CQR\IP Jwellary\Modify\Tagging_Printer\e-TagReader\obj\Release\e_TagReader.FrmCartonEntry.resources
+E:\2CQR\IP Jwellary\Modify\Tagging_Printer\e-TagReader\obj\Release\e_TagReader.FrmDefineDataBase.resources
+E:\2CQR\IP Jwellary\Modify\Tagging_Printer\e-TagReader\obj\Release\e_TagReader.FrmInventoryTray_IPJ.resources
+E:\2CQR\IP Jwellary\Modify\Tagging_Printer\e-TagReader\obj\Release\e_TagReader.FrmInventoryTray.resources
+E:\2CQR\IP Jwellary\Modify\Tagging_Printer\e-TagReader\obj\Release\e_TagReader.FrmLogin.resources
+E:\2CQR\IP Jwellary\Modify\Tagging_Printer\e-TagReader\obj\Release\e_TagReader.FrmMain.resources
+E:\2CQR\IP Jwellary\Modify\Tagging_Printer\e-TagReader\obj\Release\e_TagReader.FrmReport.resources
+E:\2CQR\IP Jwellary\Modify\Tagging_Printer\e-TagReader\obj\Release\e_TagReader.FrmTagPrinting_IPJ.resources
+E:\2CQR\IP Jwellary\Modify\Tagging_Printer\e-TagReader\obj\Release\e_TagReader.Properties.Resources.resources
+E:\2CQR\IP Jwellary\Modify\Tagging_Printer\e-TagReader\obj\Release\e-TagReader.csproj.GenerateResource.cache
+E:\2CQR\IP Jwellary\Modify\Tagging_Printer\e-TagReader\obj\Release\e-TagReader.csproj.CoreCompileInputs.cache
+E:\2CQR\IP Jwellary\Modify\Tagging_Printer\e-TagReader\obj\Release\e-TagReader.csproj.CopyComplete
+E:\2CQR\IP Jwellary\Modify\Tagging_Printer\e-TagReader\obj\Release\e-TagReader.exe
+E:\2CQR\IP Jwellary\Modify\Tagging_Printer\e-TagReader\obj\Release\e-TagReader.pdb
