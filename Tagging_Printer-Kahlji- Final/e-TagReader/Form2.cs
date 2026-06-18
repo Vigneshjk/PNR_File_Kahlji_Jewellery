@@ -392,6 +392,7 @@ namespace _2CQR
                 table.Columns.Add("DiamondAmount",      typeof(string));
                 table.Columns.Add("DesignStyleName",    typeof(string));
                 table.Columns.Add("StockItemPurity",    typeof(string));
+                table.Columns.Add("SkuNumber",          typeof(string));
                 table.Columns.Add("Huid",               typeof(string));
                 table.Columns.Add("Size",               typeof(string));
                 table.Columns.Add("DesignType",         typeof(string));
@@ -413,6 +414,7 @@ namespace _2CQR
                         o.DiamondAmount.ToString("0.####"),
                         o.DesignStyleName    ?? "",
                         o.StockItemPurity.ToString("0.####"),
+                        o.SkuNumber          ?? "",
                         o.Huid               ?? "",
                         o.Size               ?? "",
                         o.DesignType         ?? ""
@@ -437,6 +439,7 @@ namespace _2CQR
                 SetCol("DiamondAmount",      "Dia. Amount",    120, true);
                 SetCol("DesignStyleName",    "Design Style",   150, true);
                 SetCol("StockItemPurity",    "Purity",          90, true);
+                SetCol("SkuNumber",         "SkuNo.",          90, true);
                 SetCol("Huid",               "HUID",           130, true);
                 SetCol("Size",               "Size",            80, true);
                 SetCol("DesignType",         "Design Type",    130, true);
@@ -706,18 +709,8 @@ namespace _2CQR
                         string designStyle  = row.Cells["DesignStyleName"].Value?.ToString()    ?? "";
                         string purity       = row.Cells["StockItemPurity"].Value?.ToString()    ?? "";
                         string diamondAmt   = row.Cells["DiamondAmount"].Value?.ToString()      ?? "";
+                        string SkuNumber = row.Cells["SkuNumber"].Value?.ToString() ?? "";
                         string huid         = row.Cells["Huid"].Value?.ToString()               ?? "";
-
-                        //string qrCode = string.IsNullOrEmpty(barcode) ? "" :
-                        //    BitConverter.ToString(Encoding.ASCII.GetBytes(barcode)).Replace("-", "");
-
-                        //                    barcode = barcode.Trim();
-                        //                    string qrCode = string.IsNullOrEmpty(barcode)
-                        //? ""
-                        //: BitConverter.ToString(
-                        //    Encoding.ASCII.GetBytes(barcode))
-                        //    .Replace("-", "")
-                        //    .PadRight(24, '0');
 
                         string qrCode = string.IsNullOrEmpty(barcode)
                             ? ""
@@ -742,9 +735,10 @@ namespace _2CQR
                                     .Replace("#MRP#", mrp.Trim())
                                     .Replace("#Size#", size.Trim())
                                     .Replace("#QRCode#", barcode.Trim())
-                                    .Replace("#EPC#", qrCode.Trim());
+                                    .Replace("#EPC#", qrCode.Trim())//
+                                    .Replace("#SkuNumber#", SkuNumber.Trim());
 
-                        
+
                         batchPrnData.AppendLine(label);
                     }
 

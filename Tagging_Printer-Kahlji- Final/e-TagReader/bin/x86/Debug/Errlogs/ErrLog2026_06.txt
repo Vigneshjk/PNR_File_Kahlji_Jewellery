@@ -1,0 +1,32 @@
+( 18-06-2026 11:16:31 ) - Login successful: admin
+( 18-06-2026 11:16:31 ) - Loaded 6 printers.
+( 18-06-2026 11:16:31 ) - Fetching ornaments from API...
+( 18-06-2026 11:16:31 ) - Calling Auth API: http://13.211.187.96/api/Api/RfidInetagration/ValidateUser?userName=rfid@kj1&password=b1e847ca2362a91dfc411f62e6b5acf4e3d40454cf10d3da1d4a73597ea7a0fd
+( 18-06-2026 11:16:33 ) - Authentication success. LedgerKey: 2413da6e-27f5-475e-aa80-56cf2dff9427
+( 18-06-2026 11:18:02 ) - Grid loaded: 6134 items.
+( 18-06-2026 11:18:02 ) - Grid loaded: 1 items.
+( 18-06-2026 11:18:02 ) - Grid loaded: 0 items.
+( 18-06-2026 11:18:02 ) - Grid loaded: 0 items.
+( 18-06-2026 11:18:02 ) - Grid loaded: 1 items.
+( 18-06-2026 11:18:02 ) - Grid loaded: 6134 items.
+( 18-06-2026 11:18:03 ) - Grid loaded: 6134 items.
+( 18-06-2026 11:21:11 ) - Grid loaded: 22 items.
+( 18-06-2026 11:21:14 ) - Grid loaded: 6134 items.
+( 18-06-2026 11:21:14 ) - Grid loaded: 1 items.
+( 18-06-2026 11:21:15 ) - Grid loaded: 6134 items.
+( 18-06-2026 11:21:15 ) - Grid loaded: 6134 items.
+( 18-06-2026 11:21:15 ) - Grid loaded: 6134 items.
+( 18-06-2026 11:21:25 ) - Grid loaded: 1 items.
+( 18-06-2026 11:21:30 ) - Grid loaded: 6134 items.
+( 18-06-2026 11:21:31 ) - Grid loaded: 1 items.
+( 18-06-2026 11:21:31 ) - Grid loaded: 6134 items.
+( 18-06-2026 11:21:34 ) - Grid loaded: 2879 items.
+( 18-06-2026 11:21:35 ) - Grid loaded: 872 items.
+( 18-06-2026 11:21:35 ) - Grid loaded: 617 items.
+( 18-06-2026 11:21:35 ) - Grid loaded: 7 items.
+( 18-06-2026 11:21:35 ) - Grid loaded: 0 items.
+( 18-06-2026 11:21:37 ) - Grid loaded: 7 items.
+( 18-06-2026 11:21:39 ) - Grid loaded: 6134 items.
+( 18-06-2026 11:21:40 ) - Grid loaded: 6134 items.
+( 18-06-2026 11:21:40 ) - Grid loaded: 6134 items.
+( 18-06-2026 11:21:47 ) - User 'admin' logged out.

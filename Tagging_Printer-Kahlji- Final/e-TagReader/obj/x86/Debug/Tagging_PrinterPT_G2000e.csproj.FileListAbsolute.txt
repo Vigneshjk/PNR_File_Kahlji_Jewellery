@@ -373,3 +373,38 @@ D:\Vignesh\D Folder\GitProject\Final_Backup\kiro\PRNfile\Tagging_Printer-Kahlji-
 D:\Vignesh\D Folder\GitProject\Final_Backup\kiro\PRNfile\Tagging_Printer-Kahlji- Final\e-TagReader\obj\x86\Debug\Tagging_PrinterPT_G2000e.csproj.CopyComplete
 D:\Vignesh\D Folder\GitProject\Final_Backup\kiro\PRNfile\Tagging_Printer-Kahlji- Final\e-TagReader\obj\x86\Debug\2CQR_Tagging_Printer_PRNFile.exe
 D:\Vignesh\D Folder\GitProject\Final_Backup\kiro\PRNfile\Tagging_Printer-Kahlji- Final\e-TagReader\obj\x86\Debug\2CQR_Tagging_Printer_PRNFile.pdb
+D:\Vignesh\D Folder\GitProject\Final_Backup\PRN File Printer Code\New UI\Tagging_Printer-Kahlji- Final\e-TagReader\bin\x86\Debug\2CQR.ico
+D:\Vignesh\D Folder\GitProject\Final_Backup\PRN File Printer Code\New UI\Tagging_Printer-Kahlji- Final\e-TagReader\bin\x86\Debug\2CQR_Tagging_Printer_PRNFile.exe.config
+D:\Vignesh\D Folder\GitProject\Final_Backup\PRN File Printer Code\New UI\Tagging_Printer-Kahlji- Final\e-TagReader\bin\x86\Debug\2CQR_Tagging_Printer_PRNFile.exe
+D:\Vignesh\D Folder\GitProject\Final_Backup\PRN File Printer Code\New UI\Tagging_Printer-Kahlji- Final\e-TagReader\bin\x86\Debug\2CQR_Tagging_Printer_PRNFile.pdb
+D:\Vignesh\D Folder\GitProject\Final_Backup\PRN File Printer Code\New UI\Tagging_Printer-Kahlji- Final\e-TagReader\bin\x86\Debug\2CQRGConverter.dll
+D:\Vignesh\D Folder\GitProject\Final_Backup\PRN File Printer Code\New UI\Tagging_Printer-Kahlji- Final\e-TagReader\bin\x86\Debug\BouncyCastle.Crypto.dll
+D:\Vignesh\D Folder\GitProject\Final_Backup\PRN File Printer Code\New UI\Tagging_Printer-Kahlji- Final\e-TagReader\bin\x86\Debug\Csv.dll
+D:\Vignesh\D Folder\GitProject\Final_Backup\PRN File Printer Code\New UI\Tagging_Printer-Kahlji- Final\e-TagReader\bin\x86\Debug\FluentFTP.dll
+D:\Vignesh\D Folder\GitProject\Final_Backup\PRN File Printer Code\New UI\Tagging_Printer-Kahlji- Final\e-TagReader\bin\x86\Debug\Microsoft.DotNet.PlatformAbstractions.dll
+D:\Vignesh\D Folder\GitProject\Final_Backup\PRN File Printer Code\New UI\Tagging_Printer-Kahlji- Final\e-TagReader\bin\x86\Debug\Microsoft.Extensions.DependencyModel.dll
+D:\Vignesh\D Folder\GitProject\Final_Backup\PRN File Printer Code\New UI\Tagging_Printer-Kahlji- Final\e-TagReader\bin\x86\Debug\Newtonsoft.Json.dll
+D:\Vignesh\D Folder\GitProject\Final_Backup\PRN File Printer Code\New UI\Tagging_Printer-Kahlji- Final\e-TagReader\bin\x86\Debug\SdkApi.Core.dll
+D:\Vignesh\D Folder\GitProject\Final_Backup\PRN File Printer Code\New UI\Tagging_Printer-Kahlji- Final\e-TagReader\bin\x86\Debug\SharpSnmpLib.dll
+D:\Vignesh\D Folder\GitProject\Final_Backup\PRN File Printer Code\New UI\Tagging_Printer-Kahlji- Final\e-TagReader\bin\x86\Debug\System.Collections.Specialized.dll
+D:\Vignesh\D Folder\GitProject\Final_Backup\PRN File Printer Code\New UI\Tagging_Printer-Kahlji- Final\e-TagReader\bin\x86\Debug\System.Net.NameResolution.dll
+D:\Vignesh\D Folder\GitProject\Final_Backup\PRN File Printer Code\New UI\Tagging_Printer-Kahlji- Final\e-TagReader\bin\x86\Debug\System.Net.Sockets.dll
+D:\Vignesh\D Folder\GitProject\Final_Backup\PRN File Printer Code\New UI\Tagging_Printer-Kahlji- Final\e-TagReader\bin\x86\Debug\System.Runtime.InteropServices.RuntimeInformation.dll
+D:\Vignesh\D Folder\GitProject\Final_Backup\PRN File Printer Code\New UI\Tagging_Printer-Kahlji- Final\e-TagReader\bin\x86\Debug\System.Xml.XmlDocument.dll
+D:\Vignesh\D Folder\GitProject\Final_Backup\PRN File Printer Code\New UI\Tagging_Printer-Kahlji- Final\e-TagReader\bin\x86\Debug\Windows.winmd
+D:\Vignesh\D Folder\GitProject\Final_Backup\PRN File Printer Code\New UI\Tagging_Printer-Kahlji- Final\e-TagReader\bin\x86\Debug\System.Runtime.WindowsRuntime.dll
+D:\Vignesh\D Folder\GitProject\Final_Backup\PRN File Printer Code\New UI\Tagging_Printer-Kahlji- Final\e-TagReader\bin\x86\Debug\BouncyCastle.Crypto.xml
+D:\Vignesh\D Folder\GitProject\Final_Backup\PRN File Printer Code\New UI\Tagging_Printer-Kahlji- Final\e-TagReader\bin\x86\Debug\Csv.xml
+D:\Vignesh\D Folder\GitProject\Final_Backup\PRN File Printer Code\New UI\Tagging_Printer-Kahlji- Final\e-TagReader\bin\x86\Debug\FluentFTP.xml
+D:\Vignesh\D Folder\GitProject\Final_Backup\PRN File Printer Code\New UI\Tagging_Printer-Kahlji- Final\e-TagReader\bin\x86\Debug\Newtonsoft.Json.xml
+D:\Vignesh\D Folder\GitProject\Final_Backup\PRN File Printer Code\New UI\Tagging_Printer-Kahlji- Final\e-TagReader\bin\x86\Debug\SdkApi.Core.pdb
+D:\Vignesh\D Folder\GitProject\Final_Backup\PRN File Printer Code\New UI\Tagging_Printer-Kahlji- Final\e-TagReader\bin\x86\Debug\SdkApi.Core.xml
+D:\Vignesh\D Folder\GitProject\Final_Backup\PRN File Printer Code\New UI\Tagging_Printer-Kahlji- Final\e-TagReader\obj\x86\Debug\Tagging_PrinterPT_G2000e.csproj.AssemblyReference.cache
+D:\Vignesh\D Folder\GitProject\Final_Backup\PRN File Printer Code\New UI\Tagging_Printer-Kahlji- Final\e-TagReader\obj\x86\Debug\2CQR_Tagging_Printer_PRNFile.exe.config
+D:\Vignesh\D Folder\GitProject\Final_Backup\PRN File Printer Code\New UI\Tagging_Printer-Kahlji- Final\e-TagReader\obj\x86\Debug\_2CQR.Form2.resources
+D:\Vignesh\D Folder\GitProject\Final_Backup\PRN File Printer Code\New UI\Tagging_Printer-Kahlji- Final\e-TagReader\obj\x86\Debug\_2CQR.Properties.Resources.resources
+D:\Vignesh\D Folder\GitProject\Final_Backup\PRN File Printer Code\New UI\Tagging_Printer-Kahlji- Final\e-TagReader\obj\x86\Debug\Tagging_PrinterPT_G2000e.csproj.GenerateResource.cache
+D:\Vignesh\D Folder\GitProject\Final_Backup\PRN File Printer Code\New UI\Tagging_Printer-Kahlji- Final\e-TagReader\obj\x86\Debug\Tagging_PrinterPT_G2000e.csproj.CoreCompileInputs.cache
+D:\Vignesh\D Folder\GitProject\Final_Backup\PRN File Printer Code\New UI\Tagging_Printer-Kahlji- Final\e-TagReader\obj\x86\Debug\Tagging_PrinterPT_G2000e.csproj.CopyComplete
+D:\Vignesh\D Folder\GitProject\Final_Backup\PRN File Printer Code\New UI\Tagging_Printer-Kahlji- Final\e-TagReader\obj\x86\Debug\2CQR_Tagging_Printer_PRNFile.exe
+D:\Vignesh\D Folder\GitProject\Final_Backup\PRN File Printer Code\New UI\Tagging_Printer-Kahlji- Final\e-TagReader\obj\x86\Debug\2CQR_Tagging_Printer_PRNFile.pdb

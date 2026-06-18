@@ -247,6 +247,7 @@ using System;
 using System.Collections.Generic;
 using System.IO;
 using System.Net;
+using System.Text;
 using System.Threading;
 using Newtonsoft.Json;
 using Newtonsoft.Json.Linq;
@@ -295,6 +296,7 @@ namespace _2CQR
             [JsonProperty("StockItemPurity")] public decimal StockItemPurity { get; set; }
             [JsonProperty("DiamondAmount")] public decimal DiamondAmount { get; set; }
             [JsonProperty("DesignType")] public string DesignType { get; set; }
+            [JsonProperty("SkuNumber")] public string SkuNumber { get; set; }
             [JsonProperty("Huid")] public string Huid { get; set; }
             [JsonProperty("Mrp")] public decimal Mrp { get; set; }
             [JsonProperty("Size")] public string Size { get; set; }
@@ -379,11 +381,15 @@ namespace _2CQR
         }
 
         // --- Fetch ornament details with progress ---
+
         public List<OrnamentItem> GetAllEachOrnament(
-            string baseUrl, string userKey, string ledgerKey,
-            Action<string, int, int> progressCallback = null)
+    string baseUrl,
+    string userKey,
+    string ledgerKey,
+    Action<string, int, int> progressCallback = null)
         {
             var allOrnaments = new List<OrnamentItem>();
+
             try
             {
                 string toDate = DateTime.Now.ToString("yyyy/MM/dd");
@@ -399,16 +405,32 @@ namespace _2CQR
 
                     for (int i = 0; i < BATCH_SIZE && currentPage <= totalPages; i++, currentPage++)
                     {
-                        string method =
-                            $"/api/API/RfidInetagration/GetAllEachOrnament?userkey={userKey}&ledgerkey={ledgerKey}&toDate={Uri.EscapeDataString(toDate)}&page={currentPage}";
-                        string fullUrl = baseUrl.TrimEnd('/') + method;
+                        string fullUrl = baseUrl.TrimEnd('/') + "/api/Api/RfidInetagration/GetAllEachOrnament";
+                        string requestBody = JsonConvert.SerializeObject(new
+                        {
+                            toDate,
+                            page = currentPage
+                        });
+
+                        byte[] bodyBytes = Encoding.UTF8.GetBytes(requestBody);
 
                         try
                         {
                             HttpWebRequest request = WebRequest.CreateHttp(fullUrl);
                             request.ServerCertificateValidationCallback = (sender, cert, chain, err) => true;
-                            request.Method = "GET";
+                            request.Method = "POST";
+                            request.ContentType = "application/json";
+                            request.Headers.Add("userkey", userKey);
+                            request.Headers.Add("ledgerkey", ledgerKey);
+                            request.ContentLength = bodyBytes.Length;
                             request.Proxy = null;
+                            request.Timeout = 30000;
+                            request.ReadWriteTimeout = 30000;
+
+                            using (Stream requestStream = request.GetRequestStream())
+                            {
+                                requestStream.Write(bodyBytes, 0, bodyBytes.Length);
+                            }
 
                             using (HttpWebResponse response = (HttpWebResponse)request.GetResponse())
                             {
@@ -419,32 +441,81 @@ namespace _2CQR
                                         string json = reader.ReadToEnd();
 
                                         JToken token = JToken.Parse(json);
+
                                         totalPages = token["TotalPages"]?.Value<int>() ?? 1;
+
                                         JArray itemsArray = token["Collection"] as JArray;
 
                                         var settings = new JsonSerializerSettings();
                                         settings.Converters.Add(new DecimalStringConverter());
 
-                                        var ornaments = itemsArray?.ToObject<List<OrnamentItem>>(JsonSerializer.Create(settings));
+                                        var ornaments = itemsArray?.ToObject<List<OrnamentItem>>(
+                                            JsonSerializer.Create(settings));
+
                                         if (ornaments != null && ornaments.Count > 0)
                                         {
                                             batchOrnaments.AddRange(ornaments);
+
                                             progressCallback?.Invoke(
                                                 $"📦 Page {currentPage}/{totalPages}: {ornaments.Count} items (Total so far: {allOrnaments.Count + batchOrnaments.Count})",
-                                                currentPage, totalPages);
+                                                currentPage,
+                                                totalPages);
                                         }
                                     }
                                 }
                                 else
                                 {
-                                    progressCallback?.Invoke($"⚠️ Page {currentPage} failed. Status: {response.StatusCode}", currentPage, totalPages);
+                                    string errorMsg =
+                                        $"GetAllEachOrnament - Page:{currentPage}, Status:{response.StatusCode}, Url:{fullUrl}";
+
+                                    DC.ErrorLogFile(DC.ERRFILELOC, errorMsg);
+
+                                    progressCallback?.Invoke(
+                                        $"⚠️ Page {currentPage} failed. Status: {response.StatusCode}",
+                                        currentPage,
+                                        totalPages);
+
                                     break;
                                 }
                             }
                         }
+                        catch (WebException webEx)
+                        {
+                            string responseText = "";
+
+                            try
+                            {
+                                if (webEx.Response != null)
+                                {
+                                    using (var reader = new StreamReader(webEx.Response.GetResponseStream()))
+                                    {
+                                        responseText = reader.ReadToEnd();
+                                    }
+                                }
+                            }
+                            catch
+                            {
+                            }
+
+                            DC.ErrorLogFile(
+                                DC.ERRFILELOC,
+                                $"GetAllEachOrnament WebException | Page:{currentPage} | Url:{fullUrl} | Error:{webEx} | Response:{responseText}");
+
+                            progressCallback?.Invoke(
+                                $"❌ Web Error on page {currentPage}: {webEx.Message}",
+                                currentPage,
+                                totalPages);
+                        }
                         catch (Exception ex)
                         {
-                            progressCallback?.Invoke($"❌ Error on page {currentPage}: {ex.Message}", currentPage, totalPages);
+                            DC.ErrorLogFile(
+                                DC.ERRFILELOC,
+                                $"GetAllEachOrnament Exception | Page:{currentPage} | Url:{fullUrl} | Error:{ex}");
+
+                            progressCallback?.Invoke(
+                                $"❌ Error on page {currentPage}: {ex.Message}",
+                                currentPage,
+                                totalPages);
                         }
 
                         Thread.Sleep(80);
@@ -454,20 +525,131 @@ namespace _2CQR
                     {
                         allOrnaments.AddRange(batchOrnaments);
                         batchOrnaments.Clear();
+
                         GC.Collect();
                     }
 
                 } while (currentPage <= totalPages);
 
-                progressCallback?.Invoke($"✅ Completed. Total {allOrnaments.Count} items fetched.", totalPages, totalPages);
+                progressCallback?.Invoke(
+                    $"✅ Completed. Total {allOrnaments.Count} items fetched.",
+                    totalPages,
+                    totalPages);
+
                 return allOrnaments;
             }
             catch (Exception ex)
             {
-                progressCallback?.Invoke($"❌ GetAllEachOrnament Exception: {ex.Message}", 0, 1);
+                DC.ErrorLogFile(
+                    DC.ERRFILELOC,
+                    "GetAllEachOrnament Exception: " + ex);
+
+                progressCallback?.Invoke(
+                    $"❌ GetAllEachOrnament Exception: {ex.Message}",
+                    0,
+                    1);
+
                 return allOrnaments;
             }
         }
+        //public List<OrnamentItem> GetAllEachOrnament(
+        //    string baseUrl, string userKey, string ledgerKey,
+        //    Action<string, int, int> progressCallback = null)
+        //{
+        //    var allOrnaments = new List<OrnamentItem>();
+        //    try
+        //    {
+        //        string toDate = DateTime.Now.ToString("yyyy/MM/dd");
+        //        int currentPage = 1;
+        //        int totalPages = 1;
+        //        const int BATCH_SIZE = 50;
+
+        //        progressCallback?.Invoke("Starting ornament data fetch...", 0, 1);
+
+        //        do
+        //        {
+        //            var batchOrnaments = new List<OrnamentItem>();
+
+        //            for (int i = 0; i < BATCH_SIZE && currentPage <= totalPages; i++, currentPage++)
+        //            {
+        //                string fullUrl = baseUrl.TrimEnd('/') + "/api/Api/RfidInetagration/GetAllEachOrnament";
+        //                string requestBody = JsonConvert.SerializeObject(new { toDate, page = currentPage });
+        //                byte[] bodyBytes = Encoding.UTF8.GetBytes(requestBody);
+
+        //                try
+        //                {
+        //                    HttpWebRequest request = WebRequest.CreateHttp(fullUrl);
+        //                    request.ServerCertificateValidationCallback = (sender, cert, chain, err) => true;
+        //                    request.Method = "POST";
+        //                    request.ContentType = "application/json";
+        //                    request.Headers.Add("userkey", userKey);
+        //                    request.Headers.Add("ledgerkey", ledgerKey);
+        //                    request.ContentLength = bodyBytes.Length;
+        //                    request.Proxy = null;
+
+        //                    using (Stream requestStream = request.GetRequestStream())
+        //                    {
+        //                        requestStream.Write(bodyBytes, 0, bodyBytes.Length);
+        //                    }
+
+        //                    using (HttpWebResponse response = (HttpWebResponse)request.GetResponse())
+        //                    {
+        //                        if (response.StatusCode == HttpStatusCode.OK)
+        //                        {
+        //                            using (StreamReader reader = new StreamReader(response.GetResponseStream()))
+        //                            {
+        //                                string json = reader.ReadToEnd();
+
+        //                                JToken token = JToken.Parse(json);
+        //                                totalPages = token["TotalPages"]?.Value<int>() ?? 1;
+        //                                JArray itemsArray = token["Collection"] as JArray;
+
+        //                                var settings = new JsonSerializerSettings();
+        //                                settings.Converters.Add(new DecimalStringConverter());
+
+        //                                var ornaments = itemsArray?.ToObject<List<OrnamentItem>>(JsonSerializer.Create(settings));
+        //                                if (ornaments != null && ornaments.Count > 0)
+        //                                {
+        //                                    batchOrnaments.AddRange(ornaments);
+        //                                    progressCallback?.Invoke(
+        //                                        $"📦 Page {currentPage}/{totalPages}: {ornaments.Count} items (Total so far: {allOrnaments.Count + batchOrnaments.Count})",
+        //                                        currentPage, totalPages);
+        //                                }
+        //                            }
+        //                        }
+        //                        else
+        //                        {
+        //                            progressCallback?.Invoke($"⚠️ Page {currentPage} failed. Status: {response.StatusCode}", currentPage, totalPages);
+        //                            break;
+        //                        }
+        //                    }
+        //                }
+        //                catch (Exception ex)
+        //                {
+        //                    progressCallback?.Invoke($"❌ Error on page {currentPage}: {ex.Message}", currentPage, totalPages);
+        //                }
+
+        //                Thread.Sleep(80);
+        //            }
+
+        //            if (batchOrnaments.Count > 0)
+        //            {
+        //                allOrnaments.AddRange(batchOrnaments);
+        //                batchOrnaments.Clear();
+        //                GC.Collect();
+        //            }
+
+        //        } while (currentPage <= totalPages);
+
+        //        progressCallback?.Invoke($"✅ Completed. Total {allOrnaments.Count} items fetched.", totalPages, totalPages);
+        //        return allOrnaments;
+        //    }
+        //    catch (Exception ex)
+        //    {
+        //        progressCallback?.Invoke($"❌ GetAllEachOrnament Exception: {ex.Message}", 0, 1);
+        //        return allOrnaments;
+        //    }
+        //}
     }
 }
 

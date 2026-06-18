@@ -39,7 +39,7 @@ namespace _2CQR
             lic.PathWorkingDirectory = @"C:\2CQR\PRN_Printer\";
 
             // License verification
-            if (lic.LicChecker() == true)
+           if (lic.LicChecker() == true)
             {
                 Application.Run(new FrmLogin());
                 lic.LastStsCheck();
